@@ -201,6 +201,12 @@
             pill.setAttribute('class', 'nav-hover-pill');
             pill.setAttribute('fill', '#ff5800');
             pill.setAttribute('opacity', '0');
+            pill.setAttribute('rx', '17');
+            pill.setAttribute('ry', '17');
+            pill.setAttribute('x', String(x + 4));
+            pill.setAttribute('y', '20');
+            pill.setAttribute('width', String(width - 8));
+            pill.setAttribute('height', '34');
             pill.setAttribute('pointer-events', 'none');
             anchor.append(pill);
             navItems.push({text, rect, pill});
@@ -279,6 +285,8 @@
       window.addEventListener('resize', layoutNavigation, {passive:true});
     } else {
       const bar = document.createElement('div');
+      const shell = document.createElement('div');
+      shell.className = 'sticky-desktop-header';
       bar.className = 'sticky-html-header';
       const link = (label, href) => {
         const a = document.createElement('a');
