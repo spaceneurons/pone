@@ -11,8 +11,39 @@ const textAll=()=>$$('text',svg);
 const findText=(s,p=svg)=>$$('text',p).find(t=>val(t)===s);
 const xy=t=>[+tspan(t).getAttribute('x'),+tspan(t).getAttribute('y')];
 function action(el,fn,label){el.classList.add('click-target');el.setAttribute('role','button');el.setAttribute('tabindex','0');el.setAttribute('aria-label',label);el.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();fn(e)});el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});return el}
-function hit(p,x,y,w,h,fn,label){const pill=label==='Смотреть готовые';const r=S('rect',{x,y,width:w,height:h,rx:pill?h/2:8,fill:'transparent','pointer-events':'all',class:pill?'hit pill-hit':'hit'});p.append(r);return action(r,fn,label)}
-function foreign(p,x,y,w,h,el){const f=S('foreignObject',{x,y,width:w,height:h,overflow:'visible'});f.append(el);p.append(f);return f}
+// Compact the home menu without changing the coordinate system of later sections.
+let homeMenuOffset=0;
+function positionHomeTail(node,y){
+ if(page==='home'&&Number(y)>=5190){
+  node.dataset.homeMenuTail='1';
+  node.setAttribute('transform',`translate(0 ${homeMenuOffset})`);
+ }
+}
+function resizeHomeMenu(menu,visibleCount,slots){
+ const lastBottom=slots.at(-1)[1]+468;
+ // The category sidebar remains visible, even for an empty result.
+ const bottom=visibleCount?Math.max(4389.5,slots[visibleCount-1][1]+468):4389.5;
+ homeMenuOffset=Math.min(0,bottom-lastBottom);
+ const cta=menu.querySelector('rect[data-cta-motion="positions"]');
+ const label=menu.querySelector('text[data-cta-motion="positions"] tspan');
+ if(cta)cta.setAttribute('y',String(4967+homeMenuOffset));
+ if(label)label.setAttribute('y',String(5005.65+homeMenuOffset));
+ for(const rect of svg.querySelectorAll('a[aria-label="Смотреть все позиции"] > rect')){
+  rect.setAttribute('transform',`translate(0 ${homeMenuOffset})`);
+ }
+ for(const id of ['RequestForm','Gallery','Partners','Reviews','FAQ','Footer']){
+  const section=document.getElementById(id);
+  if(section)section.setAttribute('transform',`translate(0 ${homeMenuOffset})`);
+ }
+ for(const node of svg.querySelectorAll('[data-home-menu-tail]')){
+  node.setAttribute('transform',`translate(0 ${homeMenuOffset})`);
+ }
+ const height=9033+homeMenuOffset;
+ svg.setAttribute('height',String(height));
+ svg.setAttribute('viewBox',`0 0 1440 ${height}`);
+}
+function hit(p,x,y,w,h,fn,label){const pill=label==='Смотреть готовые';const r=S('rect',{x,y,width:w,height:h,rx:pill?h/2:8,fill:'transparent','pointer-events':'all',class:pill?'hit pill-hit':'hit'});p.append(r);if(p===svg)positionHomeTail(r,y);return action(r,fn,label)}
+function foreign(p,x,y,w,h,el){const f=S('foreignObject',{x,y,width:w,height:h,overflow:'visible'});f.append(el);p.append(f);if(p===svg)positionHomeTail(f,y);return f}
 function labelAt(p,x,y,msg){const t=S('text',{x,y,fill:'#393939','font-family':'Onest, Arial','font-size':22,'text-anchor':'middle'});t.textContent=msg;p.append(t);return t}
 const key='pone-cart-v5';let cart={};try{cart=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch{};for(const id of Object.keys(cart))if(!P[id]||!Number.isSafeInteger(cart[id])||cart[id]<P[id].min||cart[id]>999)delete cart[id];
 const count=()=>Object.values(cart).reduce((a,b)=>a+b,0);const total=()=>Object.entries(cart).reduce((a,[id,n])=>a+P[id].price*n,0);
@@ -131,7 +162,7 @@ if(page==='home'){
  const menu=$('#MenuConstructor',svg), menuCards=cards.filter(g=>g.dataset.kind==='Брускетты').sort((a,b)=>+a.dataset.y-+b.dataset.y||+a.dataset.x-+b.dataset.x);
  if(menu&&menuCards.length){const kinds=['Брускетты','Бургеры','Канапе','Бейглы','Нарезка','Аппетайзеры','Круассаны'];const slots=menuCards.map(g=>[+g.dataset.x,+g.dataset.y]);const original=$$('text',menu).filter(t=>(kinds.includes(val(t))||val(t)==='Боссче')&&xy(t)[0]<350);original.forEach(t=>t.style.display='none');const originalPill=$$('rect',menu).find(r=>+r.getAttribute('x')===131&&+r.getAttribute('y')===4000);if(originalPill)originalPill.style.display='none';
  const side=H('div',{class:'home-menu-tabs'}),tabs=[];const empty=labelAt(menu,870,4150,'Позиции пока отсутствуют');empty.style.display='none';
- function selectKind(kind){let i=0;for(const g of menuCards){const p=P[g.dataset.card];const ok=p.kind===kind||p.demoMetadata&&(p.demoKinds||[]).includes(kind);g.style.display=ok?'':'none';if(ok){const [x,y]=slots[i++];g.setAttribute('transform',`translate(${x-g.dataset.x} ${y-g.dataset.y})`);animateReveal(g)}}empty.style.display=i?'none':'';tabs.forEach(([v,b])=>{b.classList.toggle('selected',v===kind);b.setAttribute('aria-pressed',String(v===kind))})}
+ function selectKind(kind){let i=0;for(const g of menuCards){const p=P[g.dataset.card];const ok=p.kind===kind||p.demoMetadata&&(p.demoKinds||[]).includes(kind);g.style.display=ok?'':'none';if(ok){const [x,y]=slots[i++];g.setAttribute('transform',`translate(${x-g.dataset.x} ${y-g.dataset.y})`);animateReveal(g)}}resizeHomeMenu(menu,i,slots);empty.style.display=i?'none':'';tabs.forEach(([v,b])=>{b.classList.toggle('selected',v===kind);b.setAttribute('aria-pressed',String(v===kind))})}
  for(const v of kinds){const b=button(v,()=>selectKind(v));tabs.push([v,b]);side.append(b)}foreign(menu,131,3998,200,266,side);selectKind('Брускетты');hit(svg,131,4318,200,48,()=>location.href='constructor.html','Все позиции');}
  hit(svg,785,451,285,64,()=>location.href='boxes.html','Смотреть готовые');
  const reviews=$$('[data-slide=reviews]',svg);wireRotation(reviews,$$('#Reviews > circle',svg),[1303,7476],[60,7476],'Отзывы');
