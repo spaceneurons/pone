@@ -243,6 +243,11 @@
       shell.append(fixedSvg);
       document.body.append(shell);
 
+      // The fixed header replaces the artwork header, not just overlays it.
+      // Keep the SVG coordinates intact but remove the duplicate from rendering and focus.
+      source.style.setProperty('display', 'none', 'important');
+      source.setAttribute('aria-hidden', 'true');
+
       // Equal visual gaps between the five labels; move their hit areas and pills together.
       const layoutNavigation = () => {
         try {
