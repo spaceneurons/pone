@@ -381,3 +381,23 @@ summary:focus,summary:focus-visible,
     translate: 0 -8px;
   }
 }
+
+/* Main home CTAs mirror the native submit-button hover and press motion. */
+@media (min-width:761px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  svg.design[data-page="home"] [data-cta-motion] {
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: transform .18s ease, filter .18s ease;
+  }
+  svg.design[data-page="home"] text[data-cta-motion] { pointer-events:none; }
+  svg.design[data-page="home"]:has([data-cta-motion="hero"]:hover, a > rect[x="364"][y="450"]:hover, .hit[x="364"][y="450"]:hover) [data-cta-motion="hero"] { transform:translateY(-1px); }
+  svg.design[data-page="home"]:has([data-cta-motion="hero"]:hover, a > rect[x="364"][y="450"]:hover, .hit[x="364"][y="450"]:hover) rect[data-cta-motion="hero"] { filter:drop-shadow(0 5px 7px #00000012); }
+  svg.design[data-page="home"]:has([data-cta-motion="boxes"]:hover, a > rect[x="372"][y="3492"]:hover, .hit[x="372"][y="3492"]:hover) [data-cta-motion="boxes"] { transform:translateY(-1px); }
+  svg.design[data-page="home"]:has([data-cta-motion="boxes"]:hover, a > rect[x="372"][y="3492"]:hover, .hit[x="372"][y="3492"]:hover) rect[data-cta-motion="boxes"] { filter:drop-shadow(0 5px 7px #00000012); }
+  svg.design[data-page="home"]:has([data-cta-motion="positions"]:hover, a > rect[x="403"][y="4967"]:hover, .hit[x="403"][y="4967"]:hover) [data-cta-motion="positions"] { transform:translateY(-1px); }
+  svg.design[data-page="home"]:has([data-cta-motion="positions"]:hover, a > rect[x="403"][y="4967"]:hover, .hit[x="403"][y="4967"]:hover) rect[data-cta-motion="positions"] { filter:drop-shadow(0 5px 7px #00000012); }
+  svg.design[data-page="home"]:has([data-cta-motion="corporate"]:hover, a > rect[x="830"][y="7015"]:hover, .hit[x="830"][y="7015"]:hover) [data-cta-motion="corporate"] { transform:translateY(-1px); }
+  svg.design[data-page="home"]:has([data-cta-motion="corporate"]:hover, a > rect[x="830"][y="7015"]:hover, .hit[x="830"][y="7015"]:hover) rect[data-cta-motion="corporate"] { filter:drop-shadow(0 5px 7px #00000012); }
+  svg.design[data-page="home"]:has([data-cta-motion="contact"]:hover, a > rect[x="229"][y="8165"]:hover, .hit[x="229"][y="8165"]:hover) [data-cta-motion="contact"] { transform:translateY(-1px); }
+  svg.design[data-page="home"]:has([data-cta-motion="contact"]:hover, a > rect[x="229"][y="8165"]:hover, .hit[x="229"][y="8165"]:hover) rect[data-cta-motion="contact"] { filter:drop-shadow(0 5px 7px #00000012); }
+}
