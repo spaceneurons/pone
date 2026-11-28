@@ -387,7 +387,7 @@ summary:focus,summary:focus-visible,
   svg.design[data-page="home"] [data-cta-motion] {
     transform-box: fill-box;
     transform-origin: center;
-    transition: transform .28s cubic-bezier(.2,.85,.35,1.15), filter .28s ease;
+    transition: transform .38s cubic-bezier(.25,.7,.35,1), filter .38s ease;
   }
   svg.design[data-page="home"] text[data-cta-motion] { pointer-events:none; }
   svg.design[data-page="home"]:has([data-cta-motion="hero"]:hover, a > rect[x="364"][y="450"]:hover, .hit[x="364"][y="450"]:hover) [data-cta-motion="hero"] { transform:translateY(-8px); }
@@ -405,7 +405,7 @@ summary:focus,summary:focus-visible,
 /* Match the lift on the real request submit button; keep its normal pressed state. */
 @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
   #live-request button[type="submit"], .m-request-section button[type="submit"] {
-    transition: transform .28s cubic-bezier(.2,.85,.35,1.15), box-shadow .28s ease, background .2s ease;
+    transition: transform .38s cubic-bezier(.25,.7,.35,1), box-shadow .38s ease, background .2s ease;
   }
   #live-request button[type="submit"]:not(:disabled):hover:not(:active),
   .m-request-section button[type="submit"]:not(:disabled):hover:not(:active) {
