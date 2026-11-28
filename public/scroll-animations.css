@@ -13,3 +13,27 @@
     translate: 0 0;
   }
 }
+
+/* Hero signature: title rises first, then the service line follows. */
+@media (prefers-reduced-motion: no-preference) {
+  #Hero > text[font-size="82.2265"],
+  .m-hero > h1 {
+    animation: hero-signature-title 950ms cubic-bezier(.16,1,.3,1) 80ms both;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  #Hero > text[font-size="28.3168"],
+  .m-hero > .m-eyebrow {
+    animation: hero-signature-services 850ms cubic-bezier(.22,1,.36,1) 400ms both;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  @keyframes hero-signature-title {
+    from { opacity: 0; transform: translateY(.35em) scale(.96); clip-path: inset(0 0 100% 0); }
+    to { opacity: 1; transform: translateY(0) scale(1); clip-path: inset(0 -5% -15% -5%); }
+  }
+  @keyframes hero-signature-services {
+    from { opacity: 0; transform: translateY(.55em); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
