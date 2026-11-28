@@ -242,8 +242,8 @@ summary:focus,summary:focus-visible,
   #Solutions .solution-cta { opacity: .3; transition: opacity .22s ease; }
 }
 @media (min-width: 761px) and (hover: hover) and (pointer: fine) {
-  svg.design[data-page="home"]:has(#Solutions [data-solution-card="1"]:hover) #Solutions .solution-cta[data-solution-card="1"]),
-  svg.design[data-page="home"]:has(#Solutions [data-solution-card="2"]:hover, > .hit[x="585"][y="1648"]:hover) #Solutions .solution-cta[data-solution-card="2"]),
+  svg.design[data-page="home"]:has(#Solutions [data-solution-card="1"]:hover) #Solutions .solution-cta[data-solution-card="1"],
+  svg.design[data-page="home"]:has(#Solutions [data-solution-card="2"]:hover, > .hit[x="585"][y="1648"]:hover) #Solutions .solution-cta[data-solution-card="2"],
   svg.design[data-page="home"]:has(#Solutions [data-solution-card="3"]:hover, > .hit[x="971"][y="1648"]:hover) #Solutions .solution-cta[data-solution-card="3"] {
     opacity: 1;
   }
