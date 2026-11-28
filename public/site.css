@@ -313,15 +313,13 @@ summary:focus,summary:focus-visible,
 
 /* Ready-box carousel: switch positions immediately; retain scroll reveal and hover. */
 @media (min-width: 761px) and (prefers-reduced-motion: no-preference) {
-  #ReadyBoxes > [data-card].carousel-slide,
-  #Reviews > [data-slide="reviews"].carousel-slide {
+  #ReadyBoxes > [data-card].carousel-slide {
     transition: transform 0ms, filter .22s ease, opacity 380ms cubic-bezier(.22,.61,.36,1), translate 380ms cubic-bezier(.22,.61,.36,1);
     transition-delay: 0ms, 0ms, var(--scroll-delay, 0ms), var(--scroll-delay, 0ms);
   }
 }
 @media (min-width: 761px) and (prefers-reduced-motion: reduce) {
-  #ReadyBoxes > [data-card].carousel-slide,
-  #Reviews > [data-slide="reviews"].carousel-slide { transition: none; }
+  #ReadyBoxes > [data-card].carousel-slide { transition: none; }
 }
 
 /* Hero artwork is masked visually, but SVG masks do not clip pointer hit testing.
@@ -415,8 +413,3 @@ summary:focus,summary:focus-visible,
     box-shadow: 0 10px 12px #00000026;
   }
 }
-
-/* Match the mobile ready-box carousel's hidden scrollbar and touch scrolling. */
-.m-review-track { scrollbar-width: none; scroll-behavior: smooth; overscroll-behavior-x: contain; }
-.m-review-track::-webkit-scrollbar { display: none; }
-@media (prefers-reduced-motion: reduce) { .m-review-track { scroll-behavior: auto; } }
