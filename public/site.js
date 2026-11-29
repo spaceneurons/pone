@@ -165,7 +165,7 @@ if(page==='home'){
  function selectKind(kind){let i=0;for(const g of menuCards){const p=P[g.dataset.card];const ok=p.kind===kind||p.demoMetadata&&(p.demoKinds||[]).includes(kind);g.style.display=ok?'':'none';if(ok){const [x,y]=slots[i++];g.setAttribute('transform',`translate(${x-g.dataset.x} ${y-g.dataset.y})`);animateReveal(g)}}resizeHomeMenu(menu,i,slots);empty.style.display=i?'none':'';tabs.forEach(([v,b])=>{b.classList.toggle('selected',v===kind);b.setAttribute('aria-pressed',String(v===kind))})}
  for(const v of kinds){const b=button(v,()=>selectKind(v));tabs.push([v,b]);side.append(b)}foreign(menu,131,3998,200,266,side);selectKind('Брускетты');hit(svg,131,4318,200,48,()=>location.href='constructor.html','Все позиции');}
  hit(svg,785,451,285,64,()=>location.href='boxes.html','Смотреть готовые');
- const reviews=$$('[data-slide=reviews]',svg);wireRotation(reviews,$$('#Reviews > circle',svg),[1303,7476],[60,7476],'Отзывы');
+ const reviews=$$('#Reviews > [data-slide=reviews]',svg).sort((a,b)=>+a.dataset.slideX-+b.dataset.slideX);wireRotation(reviews,$$('#Reviews > circle',svg),[1303,7476],[60,7476],'Отзывы');
  const boxes=cards.filter(g=>g.dataset.kind==='Фудбоксы').sort((a,b)=>+a.dataset.x-+b.dataset.x);wireRotation(boxes,$$('#ReadyBoxesPagination circle',svg),[1310,3048],[63,3048],'Готовые наборы');
  const gallery=$$('[data-gallery]',svg), fills=gallery.map(g=>g.getAttribute('fill'));let gi=0;
  if(gallery.length){const gal=d=>{gi=(gi+d+gallery.length)%gallery.length;gallery.forEach((g,i)=>{g.setAttribute('fill',fills[(i+gi)%gallery.length]);animateReveal(g,d)})};hit(svg,1318,6084,61,61,()=>gal(1),'Следующая фотография');hit(svg,75,6084,61,61,()=>gal(-1),'Предыдущая фотография');}
