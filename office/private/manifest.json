@@ -1,0 +1,3333 @@
+{
+  "texts": {
+    "index.html:1": {
+      "page": "index.html",
+      "value": "Смотреть все позиции →"
+    },
+    "index.html:2": {
+      "page": "index.html",
+      "value": "Фильтр"
+    },
+    "index.html:3": {
+      "page": "index.html",
+      "value": "Меню"
+    },
+    "index.html:4": {
+      "page": "index.html",
+      "value": "Брускетты"
+    },
+    "index.html:5": {
+      "page": "index.html",
+      "value": "Бургеры"
+    },
+    "index.html:6": {
+      "page": "index.html",
+      "value": "Канапе"
+    },
+    "index.html:7": {
+      "page": "index.html",
+      "value": "Круассаны"
+    },
+    "index.html:8": {
+      "page": "index.html",
+      "value": "Бейглы"
+    },
+    "index.html:9": {
+      "page": "index.html",
+      "value": "Боссче"
+    },
+    "index.html:10": {
+      "page": "index.html",
+      "value": "Аппетайзеры"
+    },
+    "index.html:11": {
+      "page": "index.html",
+      "value": "Все позиции        →"
+    },
+    "index.html:12": {
+      "page": "index.html",
+      "value": "Брускетта с томатом"
+    },
+    "index.html:13": {
+      "page": "index.html",
+      "value": "50 г"
+    },
+    "index.html:14": {
+      "page": "index.html",
+      "value": "Багет, томаты, крем-соус, "
+    },
+    "index.html:15": {
+      "page": "index.html",
+      "value": "лук-порей, шпинат"
+    },
+    "index.html:16": {
+      "page": "index.html",
+      "value": "Веган"
+    },
+    "index.html:17": {
+      "page": "index.html",
+      "value": "2 Br"
+    },
+    "index.html:21": {
+      "page": "index.html",
+      "value": "Брускетта с говядиной"
+    },
+    "index.html:22": {
+      "page": "index.html",
+      "value": "50 г"
+    },
+    "index.html:23": {
+      "page": "index.html",
+      "value": "Багет, томаты, говядина, "
+    },
+    "index.html:24": {
+      "page": "index.html",
+      "value": "укроп, соус-барбекю, крем-"
+    },
+    "index.html:25": {
+      "page": "index.html",
+      "value": "соус, лук-порей, шпинат..."
+    },
+    "index.html:26": {
+      "page": "index.html",
+      "value": "Мясное"
+    },
+    "index.html:27": {
+      "page": "index.html",
+      "value": "2 Br"
+    },
+    "index.html:31": {
+      "page": "index.html",
+      "value": "Брускетта с лососем"
+    },
+    "index.html:32": {
+      "page": "index.html",
+      "value": "50 г"
+    },
+    "index.html:33": {
+      "page": "index.html",
+      "value": "Багет, томаты, лосось, "
+    },
+    "index.html:34": {
+      "page": "index.html",
+      "value": "укроп, соус-барбекю, крем-"
+    },
+    "index.html:35": {
+      "page": "index.html",
+      "value": "соус, лук-порей, шпинат..."
+    },
+    "index.html:36": {
+      "page": "index.html",
+      "value": "Рыбное"
+    },
+    "index.html:37": {
+      "page": "index.html",
+      "value": "Хит!"
+    },
+    "index.html:38": {
+      "page": "index.html",
+      "value": "2 Br"
+    },
+    "index.html:42": {
+      "page": "index.html",
+      "value": "Брускетта со свининой"
+    },
+    "index.html:43": {
+      "page": "index.html",
+      "value": "50 г"
+    },
+    "index.html:44": {
+      "page": "index.html",
+      "value": "Багет, томаты, свинина, "
+    },
+    "index.html:45": {
+      "page": "index.html",
+      "value": "укроп, соус-барбекю, крем-"
+    },
+    "index.html:46": {
+      "page": "index.html",
+      "value": "соус, лук-порей, шпинат..."
+    },
+    "index.html:47": {
+      "page": "index.html",
+      "value": "Мясное"
+    },
+    "index.html:48": {
+      "page": "index.html",
+      "value": "2 Br"
+    },
+    "index.html:52": {
+      "page": "index.html",
+      "value": "Брускетта с креветками"
+    },
+    "index.html:53": {
+      "page": "index.html",
+      "value": "50 г"
+    },
+    "index.html:54": {
+      "page": "index.html",
+      "value": "Багет, томаты, крем-соус, "
+    },
+    "index.html:55": {
+      "page": "index.html",
+      "value": "лук-порей, шпинат"
+    },
+    "index.html:56": {
+      "page": "index.html",
+      "value": "Рыбное"
+    },
+    "index.html:57": {
+      "page": "index.html",
+      "value": "2 Br"
+    },
+    "index.html:61": {
+      "page": "index.html",
+      "value": "Брускетта с томатом"
+    },
+    "index.html:62": {
+      "page": "index.html",
+      "value": "50 г"
+    },
+    "index.html:63": {
+      "page": "index.html",
+      "value": "Багет, томаты, крем-соус, "
+    },
+    "index.html:64": {
+      "page": "index.html",
+      "value": "лук-порей, шпинат"
+    },
+    "index.html:65": {
+      "page": "index.html",
+      "value": "Веган"
+    },
+    "index.html:66": {
+      "page": "index.html",
+      "value": "2 Br"
+    },
+    "index.html:70": {
+      "page": "index.html",
+      "value": "Меню-конструктор"
+    },
+    "index.html:71": {
+      "page": "index.html",
+      "value": "На нашли подходящий фудбокс? Соберите самостоятельно!"
+    },
+    "index.html:72": {
+      "page": "index.html",
+      "value": "Смотреть все боксы →"
+    },
+    "index.html:73": {
+      "page": "index.html",
+      "value": "Фудбокс Новогодний"
+    },
+    "index.html:74": {
+      "page": "index.html",
+      "value": "1050 г"
+    },
+    "index.html:75": {
+      "page": "index.html",
+      "value": "Хлеб с хлебом, помидоры с "
+    },
+    "index.html:76": {
+      "page": "index.html",
+      "value": "огурцом, тартелетки с креветкой и "
+    },
+    "index.html:77": {
+      "page": "index.html",
+      "value": "творожным сыром"
+    },
+    "index.html:78": {
+      "page": "index.html",
+      "value": "250 Br"
+    },
+    "index.html:82": {
+      "page": "index.html",
+      "value": "Фудбокс 8-е Марта"
+    },
+    "index.html:83": {
+      "page": "index.html",
+      "value": "2350 г"
+    },
+    "index.html:84": {
+      "page": "index.html",
+      "value": "Канапе с клубникой, брускетты с "
+    },
+    "index.html:85": {
+      "page": "index.html",
+      "value": "авокадо и говядиной, тартелетки с "
+    },
+    "index.html:86": {
+      "page": "index.html",
+      "value": "креветкой и зеленью"
+    },
+    "index.html:87": {
+      "page": "index.html",
+      "value": "ХИТ!"
+    },
+    "index.html:88": {
+      "page": "index.html",
+      "value": "250 Br"
+    },
+    "index.html:92": {
+      "page": "index.html",
+      "value": "Готовые наборы"
+    },
+    "index.html:93": {
+      "page": "index.html",
+      "value": "Выберите уже готовый фудбокс для вашего мероприятия"
+    },
+    "index.html:94": {
+      "page": "index.html",
+      "value": "Фудбокс Офисный"
+    },
+    "index.html:95": {
+      "page": "index.html",
+      "value": "1350 г"
+    },
+    "index.html:96": {
+      "page": "index.html",
+      "value": "Канапе с клубникой, брускетты с "
+    },
+    "index.html:97": {
+      "page": "index.html",
+      "value": "авокадо и говядиной, тартелетки с "
+    },
+    "index.html:98": {
+      "page": "index.html",
+      "value": "креветкой и зеленью"
+    },
+    "index.html:99": {
+      "page": "index.html",
+      "value": "ХИТ!"
+    },
+    "index.html:100": {
+      "page": "index.html",
+      "value": "250 Br"
+    },
+    "index.html:104": {
+      "page": "index.html",
+      "value": "Вкусно и свежо"
+    },
+    "index.html:105": {
+      "page": "index.html",
+      "value": "Никаких полуфабрикатов — только свежие продукты "
+    },
+    "index.html:106": {
+      "page": "index.html",
+      "value": "от проверенных поставщиков. "
+    },
+    "index.html:107": {
+      "page": "index.html",
+      "value": "Экономия времени"
+    },
+    "index.html:108": {
+      "page": "index.html",
+      "value": "Проведите время с близкими, "
+    },
+    "index.html:109": {
+      "page": "index.html",
+      "value": "пока вы сделаем все за вас!"
+    },
+    "index.html:110": {
+      "page": "index.html",
+      "value": "Чистота и безопасность"
+    },
+    "index.html:111": {
+      "page": "index.html",
+      "value": "Герметичные эко-упаковки, в которых приезжает "
+    },
+    "index.html:112": {
+      "page": "index.html",
+      "value": "каждый заказ"
+    },
+    "index.html:113": {
+      "page": "index.html",
+      "value": "Выверенная рецептура"
+    },
+    "index.html:114": {
+      "page": "index.html",
+      "value": "Готовим по рецептам, которые так полюбились нашим "
+    },
+    "index.html:115": {
+      "page": "index.html",
+      "value": "клиентам"
+    },
+    "index.html:116": {
+      "page": "index.html",
+      "value": "Почему выбирают нас?"
+    },
+    "index.html:117": {
+      "page": "index.html",
+      "value": "Всё, что нужно знать о нас — коротко:"
+    },
+    "index.html:118": {
+      "page": "index.html",
+      "value": "Выбрать решение"
+    },
+    "index.html:119": {
+      "page": "index.html",
+      "value": "Готовые решения, конструктор или персональный подбор – так, как удобно вам\n"
+    },
+    "index.html:121": {
+      "page": "index.html",
+      "value": "Готовые боксы"
+    },
+    "index.html:122": {
+      "page": "index.html",
+      "value": "Каталог собранных фудбоксов "
+    },
+    "index.html:123": {
+      "page": "index.html",
+      "value": "под любое мероприятие"
+    },
+    "index.html:125": {
+      "page": "index.html",
+      "value": "Смотреть все боксы"
+    },
+    "index.html:128": {
+      "page": "index.html",
+      "value": "Собери сам!"
+    },
+    "index.html:129": {
+      "page": "index.html",
+      "value": "Удобный конструктор для "
+    },
+    "index.html:130": {
+      "page": "index.html",
+      "value": "сбора бокса онлайн"
+    },
+    "index.html:132": {
+      "page": "index.html",
+      "value": "Нужна наша помощь?"
+    },
+    "index.html:133": {
+      "page": "index.html",
+      "value": "Наш менеджер подберет "
+    },
+    "index.html:134": {
+      "page": "index.html",
+      "value": "блюда под ваш вкус и бюджет!"
+    },
+    "index.html:135": {
+      "page": "index.html",
+      "value": "Оставить заявку"
+    },
+    "index.html:138": {
+      "page": "index.html",
+      "value": "обрать свой бокс"
+    },
+    "index.html:140": {
+      "page": "index.html",
+      "value": "С"
+    },
+    "index.html:142": {
+      "page": "index.html",
+      "value": "Свежие продукты"
+    },
+    "index.html:143": {
+      "page": "index.html",
+      "value": "Готовим в день мероприятия"
+    },
+    "index.html:144": {
+      "page": "index.html",
+      "value": "Меню под вас"
+    },
+    "index.html:145": {
+      "page": "index.html",
+      "value": "У"
+    },
+    "index.html:146": {
+      "page": "index.html",
+      "value": "чтём вкусы, аллергии и "
+    },
+    "index.html:147": {
+      "page": "index.html",
+      "value": "бюджет"
+    },
+    "index.html:148": {
+      "page": "index.html",
+      "value": "Срочные заказы"
+    },
+    "index.html:149": {
+      "page": "index.html",
+      "value": "Примем срочный заказ и "
+    },
+    "index.html:150": {
+      "page": "index.html",
+      "value": "привезём вовремя"
+    },
+    "index.html:151": {
+      "page": "index.html",
+      "value": "Фикс-стоимость"
+    },
+    "index.html:152": {
+      "page": "index.html",
+      "value": "Без скрытых платежей\n"
+    },
+    "index.html:153": {
+      "page": "index.html",
+      "value": "и доплат"
+    },
+    "index.html:154": {
+      "page": "index.html",
+      "value": "Отзывы"
+    },
+    "index.html:155": {
+      "page": "index.html",
+      "value": "Отзывы на фудбоксы от наих клиентов и их гостей"
+    },
+    "index.html:156": {
+      "page": "index.html",
+      "value": "В каком виде приезжает заказ?В каком виде "
+    },
+    "index.html:157": {
+      "page": "index.html",
+      "value": "приезжает заказ?В каком виде приезжает"
+    },
+    "index.html:158": {
+      "page": "index.html",
+      "value": "В каком виде приезжает заказ?"
+    },
+    "index.html:159": {
+      "page": "index.html",
+      "value": "Какие есть способы оплаты?"
+    },
+    "index.html:160": {
+      "page": "index.html",
+      "value": "Как мне узнать состав блюд и КБЖУ?"
+    },
+    "index.html:161": {
+      "page": "index.html",
+      "value": "Сколько стоит доставка и где самовывоз?"
+    },
+    "index.html:162": {
+      "page": "index.html",
+      "value": "Какая сумма минимального заказа?"
+    },
+    "index.html:163": {
+      "page": "index.html",
+      "value": "Минимальной суммы нет. Большинство позиций – "
+    },
+    "index.html:164": {
+      "page": "index.html",
+      "value": "от 5 порций, а часть закусок можно заказать от 1 "
+    },
+    "index.html:165": {
+      "page": "index.html",
+      "value": "порции: минимум показан в карточке. Точное "
+    },
+    "index.html:166": {
+      "page": "index.html",
+      "value": "количество в порции указано в карточке товара."
+    },
+    "index.html:167": {
+      "page": "index.html",
+      "value": "Часто задаваемые "
+    },
+    "index.html:168": {
+      "page": "index.html",
+      "value": "вопросы"
+    },
+    "index.html:169": {
+      "page": "index.html",
+      "value": "Собрали самое важное о заказах, "
+    },
+    "index.html:170": {
+      "page": "index.html",
+      "value": "доставке и оплате. Не нашли ответ "
+    },
+    "index.html:171": {
+      "page": "index.html",
+      "value": "— позвоните, разберёмся вместе."
+    },
+    "index.html:172": {
+      "page": "index.html",
+      "value": "Связаться с нами"
+    },
+    "index.html:173": {
+      "page": "index.html",
+      "value": "Галерея"
+    },
+    "index.html:174": {
+      "page": "index.html",
+      "value": "Отзывы на фудбоксы от наших клиентов и их гостей"
+    },
+    "index.html:175": {
+      "page": "index.html",
+      "value": "Обед "
+    },
+    "index.html:176": {
+      "page": "index.html",
+      "value": "для "
+    },
+    "index.html:177": {
+      "page": "index.html",
+      "value": "команды "
+    },
+    "index.html:178": {
+      "page": "index.html",
+      "value": "в "
+    },
+    "index.html:179": {
+      "page": "index.html",
+      "value": "разгар "
+    },
+    "index.html:180": {
+      "page": "index.html",
+      "value": "рабочей "
+    },
+    "index.html:181": {
+      "page": "index.html",
+      "value": "недели, "
+    },
+    "index.html:182": {
+      "page": "index.html",
+      "value": "питание "
+    },
+    "index.html:183": {
+      "page": "index.html",
+      "value": "на "
+    },
+    "index.html:184": {
+      "page": "index.html",
+      "value": "конференции, "
+    },
+    "index.html:185": {
+      "page": "index.html",
+      "value": "перекусы "
+    },
+    "index.html:186": {
+      "page": "index.html",
+      "value": "на "
+    },
+    "index.html:187": {
+      "page": "index.html",
+      "value": "выездном "
+    },
+    "index.html:188": {
+      "page": "index.html",
+      "value": "мероприятии "
+    },
+    "index.html:189": {
+      "page": "index.html",
+      "value": "или "
+    },
+    "index.html:190": {
+      "page": "index.html",
+      "value": "угощение "
+    },
+    "index.html:191": {
+      "page": "index.html",
+      "value": "для "
+    },
+    "index.html:192": {
+      "page": "index.html",
+      "value": "гостей "
+    },
+    "index.html:193": {
+      "page": "index.html",
+      "value": "праздника "
+    },
+    "index.html:194": {
+      "page": "index.html",
+      "value": "— "
+    },
+    "index.html:195": {
+      "page": "index.html",
+      "value": "под "
+    },
+    "index.html:196": {
+      "page": "index.html",
+      "value": "каждую "
+    },
+    "index.html:197": {
+      "page": "index.html",
+      "value": "задачу "
+    },
+    "index.html:198": {
+      "page": "index.html",
+      "value": "собираем "
+    },
+    "index.html:199": {
+      "page": "index.html",
+      "value": "свой "
+    },
+    "index.html:200": {
+      "page": "index.html",
+      "value": "бокс. "
+    },
+    "index.html:201": {
+      "page": "index.html",
+      "value": "Подберём "
+    },
+    "index.html:202": {
+      "page": "index.html",
+      "value": "меню "
+    },
+    "index.html:203": {
+      "page": "index.html",
+      "value": "под "
+    },
+    "index.html:204": {
+      "page": "index.html",
+      "value": "формат, "
+    },
+    "index.html:205": {
+      "page": "index.html",
+      "value": "количество "
+    },
+    "index.html:206": {
+      "page": "index.html",
+      "value": "человек "
+    },
+    "index.html:207": {
+      "page": "index.html",
+      "value": "и "
+    },
+    "index.html:208": {
+      "page": "index.html",
+      "value": "бюджет: "
+    },
+    "index.html:209": {
+      "page": "index.html",
+      "value": "от "
+    },
+    "index.html:210": {
+      "page": "index.html",
+      "value": "лёгких "
+    },
+    "index.html:211": {
+      "page": "index.html",
+      "value": "перекусов "
+    },
+    "index.html:212": {
+      "page": "index.html",
+      "value": "до "
+    },
+    "index.html:213": {
+      "page": "index.html",
+      "value": "полноценных "
+    },
+    "index.html:214": {
+      "page": "index.html",
+      "value": "обедов.\n"
+    },
+    "index.html:216": {
+      "page": "index.html",
+      "value": "Канапе, "
+    },
+    "index.html:217": {
+      "page": "index.html",
+      "value": "брускетты, "
+    },
+    "index.html:218": {
+      "page": "index.html",
+      "value": "мини-сэндвичи, "
+    },
+    "index.html:219": {
+      "page": "index.html",
+      "value": "тарталетки, "
+    },
+    "index.html:220": {
+      "page": "index.html",
+      "value": "сырные "
+    },
+    "index.html:221": {
+      "page": "index.html",
+      "value": "и "
+    },
+    "index.html:222": {
+      "page": "index.html",
+      "value": "фруктовые "
+    },
+    "index.html:223": {
+      "page": "index.html",
+      "value": "тарелки, "
+    },
+    "index.html:224": {
+      "page": "index.html",
+      "value": "свежие "
+    },
+    "index.html:225": {
+      "page": "index.html",
+      "value": "овощи "
+    },
+    "index.html:226": {
+      "page": "index.html",
+      "value": "и "
+    },
+    "index.html:227": {
+      "page": "index.html",
+      "value": "соусы "
+    },
+    "index.html:228": {
+      "page": "index.html",
+      "value": "— "
+    },
+    "index.html:229": {
+      "page": "index.html",
+      "value": "есть "
+    },
+    "index.html:230": {
+      "page": "index.html",
+      "value": "из "
+    },
+    "index.html:231": {
+      "page": "index.html",
+      "value": "чего "
+    },
+    "index.html:232": {
+      "page": "index.html",
+      "value": "собрать "
+    },
+    "index.html:233": {
+      "page": "index.html",
+      "value": "и "
+    },
+    "index.html:234": {
+      "page": "index.html",
+      "value": "лёгкий "
+    },
+    "index.html:235": {
+      "page": "index.html",
+      "value": "фуршет, "
+    },
+    "index.html:236": {
+      "page": "index.html",
+      "value": "и "
+    },
+    "index.html:237": {
+      "page": "index.html",
+      "value": "сытный "
+    },
+    "index.html:238": {
+      "page": "index.html",
+      "value": "перекус. "
+    },
+    "index.html:239": {
+      "page": "index.html",
+      "value": "Гости "
+    },
+    "index.html:240": {
+      "page": "index.html",
+      "value": "не "
+    },
+    "index.html:241": {
+      "page": "index.html",
+      "value": "останутся "
+    },
+    "index.html:242": {
+      "page": "index.html",
+      "value": "равнодушными, "
+    },
+    "index.html:243": {
+      "page": "index.html",
+      "value": "а "
+    },
+    "index.html:244": {
+      "page": "index.html",
+      "value": "вы "
+    },
+    "index.html:245": {
+      "page": "index.html",
+      "value": "— "
+    },
+    "index.html:246": {
+      "page": "index.html",
+      "value": "без "
+    },
+    "index.html:247": {
+      "page": "index.html",
+      "value": "комплиментов.\n"
+    },
+    "index.html:249": {
+      "page": "index.html",
+      "value": "С "
+    },
+    "index.html:250": {
+      "page": "index.html",
+      "value": "юрлицами "
+    },
+    "index.html:251": {
+      "page": "index.html",
+      "value": "работаем "
+    },
+    "index.html:252": {
+      "page": "index.html",
+      "value": "просто "
+    },
+    "index.html:253": {
+      "page": "index.html",
+      "value": "и "
+    },
+    "index.html:254": {
+      "page": "index.html",
+      "value": "прозрачно: "
+    },
+    "index.html:255": {
+      "page": "index.html",
+      "value": "договор, "
+    },
+    "index.html:256": {
+      "page": "index.html",
+      "value": "счёт, "
+    },
+    "index.html:257": {
+      "page": "index.html",
+      "value": "полный "
+    },
+    "index.html:258": {
+      "page": "index.html",
+      "value": "пакет "
+    },
+    "index.html:259": {
+      "page": "index.html",
+      "value": "закрывающих "
+    },
+    "index.html:260": {
+      "page": "index.html",
+      "value": "документов. "
+    },
+    "index.html:261": {
+      "page": "index.html",
+      "value": "Постоянным "
+    },
+    "index.html:262": {
+      "page": "index.html",
+      "value": "клиентам "
+    },
+    "index.html:263": {
+      "page": "index.html",
+      "value": "— "
+    },
+    "index.html:264": {
+      "page": "index.html",
+      "value": "отсрочка "
+    },
+    "index.html:265": {
+      "page": "index.html",
+      "value": "платежа "
+    },
+    "index.html:266": {
+      "page": "index.html",
+      "value": "и "
+    },
+    "index.html:267": {
+      "page": "index.html",
+      "value": "персональный "
+    },
+    "index.html:268": {
+      "page": "index.html",
+      "value": "менеджер, "
+    },
+    "index.html:269": {
+      "page": "index.html",
+      "value": "который "
+    },
+    "index.html:270": {
+      "page": "index.html",
+      "value": "знает "
+    },
+    "index.html:271": {
+      "page": "index.html",
+      "value": "ваши "
+    },
+    "index.html:272": {
+      "page": "index.html",
+      "value": "предпочтения. "
+    },
+    "index.html:273": {
+      "page": "index.html",
+      "value": "Вам "
+    },
+    "index.html:274": {
+      "page": "index.html",
+      "value": "остаётся "
+    },
+    "index.html:275": {
+      "page": "index.html",
+      "value": "заниматься "
+    },
+    "index.html:276": {
+      "page": "index.html",
+      "value": "событием "
+    },
+    "index.html:277": {
+      "page": "index.html",
+      "value": "— "
+    },
+    "index.html:278": {
+      "page": "index.html",
+      "value": "о "
+    },
+    "index.html:279": {
+      "page": "index.html",
+      "value": "еде "
+    },
+    "index.html:280": {
+      "page": "index.html",
+      "value": "позаботимся "
+    },
+    "index.html:281": {
+      "page": "index.html",
+      "value": "мы."
+    },
+    "index.html:282": {
+      "page": "index.html",
+      "value": "Обсудить мой корпоратив"
+    },
+    "index.html:283": {
+      "page": "index.html",
+      "value": "Расскажите, что задумали — предложим решение!"
+    },
+    "index.html:284": {
+      "page": "index.html",
+      "value": "Партнерам"
+    },
+    "index.html:285": {
+      "page": "index.html",
+      "value": "Контакты"
+    },
+    "index.html:287": {
+      "page": "index.html",
+      "value": "ООО "
+    },
+    "index.html:288": {
+      "page": "index.html",
+      "value": "«Вкусный "
+    },
+    "index.html:289": {
+      "page": "index.html",
+      "value": "след»"
+    },
+    "index.html:291": {
+      "page": "index.html",
+      "value": "ООО «Вкусный след»\n"
+    },
+    "index.html:292": {
+      "page": "index.html",
+      "value": "УНП 193870879, 220021, "
+    },
+    "index.html:293": {
+      "page": "index.html",
+      "value": "Республика Беларусь,\n"
+    },
+    "index.html:294": {
+      "page": "index.html",
+      "value": "г. Минск, переулок Бехтерева, "
+    },
+    "index.html:295": {
+      "page": "index.html",
+      "value": "д. 10/2"
+    },
+    "index.html:296": {
+      "page": "index.html",
+      "value": "Вкусный След"
+    },
+    "index.html:297": {
+      "page": "index.html",
+      "value": "О нас"
+    },
+    "index.html:298": {
+      "page": "index.html",
+      "value": "Оплата и доставка"
+    },
+    "index.html:299": {
+      "page": "index.html",
+      "value": "Вопрос-ответ"
+    },
+    "index.html:300": {
+      "page": "index.html",
+      "value": "Отзывы"
+    },
+    "index.html:301": {
+      "page": "index.html",
+      "value": "Партнерам"
+    },
+    "index.html:302": {
+      "page": "index.html",
+      "value": "Галерея"
+    },
+    "index.html:303": {
+      "page": "index.html",
+      "value": "+375 (44) 12-34-567"
+    },
+    "index.html:304": {
+      "page": "index.html",
+      "value": "Прием заказов с 09:00 до 23:00\n"
+    },
+    "index.html:305": {
+      "page": "index.html",
+      "value": "Без выходных"
+    },
+    "index.html:306": {
+      "page": "index.html",
+      "value": "pochta@mail.ru"
+    },
+    "index.html:307": {
+      "page": "index.html",
+      "value": "Самовывоз: ул Притыцкого 26"
+    },
+    "index.html:308": {
+      "page": "index.html",
+      "value": "Собрать фудбокс"
+    },
+    "index.html:309": {
+      "page": "index.html",
+      "value": "ФУДБОКСЫ • КОРПОРАТИВЫ • ФУРШЕТЫ"
+    },
+    "index.html:310": {
+      "page": "index.html",
+      "value": "ВКУСНЫЙ СЛЕД"
+    },
+    "index.html:311": {
+      "page": "index.html",
+      "value": "Смотреть готовые"
+    },
+    "index.html:314": {
+      "page": "index.html",
+      "value": "Корзина (1)"
+    },
+    "index.html:315": {
+      "page": "index.html",
+      "value": "Меню"
+    },
+    "index.html:316": {
+      "page": "index.html",
+      "value": "Готовые наборы"
+    },
+    "index.html:317": {
+      "page": "index.html",
+      "value": "Парнерам"
+    },
+    "index.html:318": {
+      "page": "index.html",
+      "value": "Доставка и оплата"
+    },
+    "index.html:319": {
+      "page": "index.html",
+      "value": "Кафе"
+    },
+    "index.html:320": {
+      "page": "index.html",
+      "value": "Вкусный След"
+    },
+    "index.html:321": {
+      "page": "index.html",
+      "value": "Позвонить нам"
+    },
+    "index.html:322": {
+      "page": "index.html",
+      "value": "Оставить заявку"
+    },
+    "index.html:323": {
+      "page": "index.html",
+      "value": "Остались вопросы? Наш менеджер "
+    },
+    "index.html:324": {
+      "page": "index.html",
+      "value": "свяжется с вами и поможет с "
+    },
+    "index.html:325": {
+      "page": "index.html",
+      "value": "оформлением и подбором заказа в "
+    },
+    "index.html:326": {
+      "page": "index.html",
+      "value": "самое ближайшее время!"
+    },
+    "index.html:327": {
+      "page": "index.html",
+      "value": "Ваше имя"
+    },
+    "index.html:328": {
+      "page": "index.html",
+      "value": "E-mail"
+    },
+    "index.html:329": {
+      "page": "index.html",
+      "value": "+375 (...)"
+    },
+    "index.html:330": {
+      "page": "index.html",
+      "value": "*"
+    },
+    "index.html:331": {
+      "page": "index.html",
+      "value": "Комментарий"
+    },
+    "index.html:332": {
+      "page": "index.html",
+      "value": "Отправить"
+    },
+    "index.html:333": {
+      "page": "index.html",
+      "value": "*"
+    },
+    "index.html:334": {
+      "page": "index.html",
+      "value": "Я принимаю пользовательское соглашение"
+    },
+    "index.html:335": {
+      "page": "index.html",
+      "value": "Я согласен на обработку и хранение моих "
+    },
+    "index.html:336": {
+      "page": "index.html",
+      "value": "персональных данных"
+    },
+    "constructor.html:1": {
+      "page": "constructor.html",
+      "value": "Меню-конструктор"
+    },
+    "constructor.html:2": {
+      "page": "constructor.html",
+      "value": "На нашли подходящий фудбокс? Соберите самостоятельно!\n"
+    },
+    "constructor.html:5": {
+      "page": "constructor.html",
+      "value": "На главную"
+    },
+    "constructor.html:6": {
+      "page": "constructor.html",
+      "value": "Брускетта с томатом"
+    },
+    "constructor.html:7": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:8": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, крем-соус, "
+    },
+    "constructor.html:9": {
+      "page": "constructor.html",
+      "value": "лук-порей, шпинат"
+    },
+    "constructor.html:10": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:14": {
+      "page": "constructor.html",
+      "value": "Веган"
+    },
+    "constructor.html:15": {
+      "page": "constructor.html",
+      "value": "Брускетта с томатом"
+    },
+    "constructor.html:16": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:17": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, крем-соус, "
+    },
+    "constructor.html:18": {
+      "page": "constructor.html",
+      "value": "лук-порей, шпинат"
+    },
+    "constructor.html:19": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:23": {
+      "page": "constructor.html",
+      "value": "Веган"
+    },
+    "constructor.html:24": {
+      "page": "constructor.html",
+      "value": "Брускетта с томатом"
+    },
+    "constructor.html:25": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:26": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, крем-соус, "
+    },
+    "constructor.html:27": {
+      "page": "constructor.html",
+      "value": "лук-порей, шпинат"
+    },
+    "constructor.html:28": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:32": {
+      "page": "constructor.html",
+      "value": "Веган"
+    },
+    "constructor.html:33": {
+      "page": "constructor.html",
+      "value": "Брускетта с говядиной"
+    },
+    "constructor.html:34": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:35": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, говядина, "
+    },
+    "constructor.html:36": {
+      "page": "constructor.html",
+      "value": "укроп, соус-барбекю, крем-"
+    },
+    "constructor.html:37": {
+      "page": "constructor.html",
+      "value": "соус, лук-порей, шпинат..."
+    },
+    "constructor.html:38": {
+      "page": "constructor.html",
+      "value": "Мясное"
+    },
+    "constructor.html:39": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:43": {
+      "page": "constructor.html",
+      "value": "Брускетта с говядиной"
+    },
+    "constructor.html:44": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:45": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, говядина, "
+    },
+    "constructor.html:46": {
+      "page": "constructor.html",
+      "value": "укроп, соус-барбекю, крем-"
+    },
+    "constructor.html:47": {
+      "page": "constructor.html",
+      "value": "соус, лук-порей, шпинат..."
+    },
+    "constructor.html:48": {
+      "page": "constructor.html",
+      "value": "Мясное"
+    },
+    "constructor.html:49": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:53": {
+      "page": "constructor.html",
+      "value": "Брускетта с говядиной"
+    },
+    "constructor.html:54": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:55": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, говядина, "
+    },
+    "constructor.html:56": {
+      "page": "constructor.html",
+      "value": "укроп, соус-барбекю, крем-"
+    },
+    "constructor.html:57": {
+      "page": "constructor.html",
+      "value": "соус, лук-порей, шпинат..."
+    },
+    "constructor.html:58": {
+      "page": "constructor.html",
+      "value": "Мясное"
+    },
+    "constructor.html:59": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:63": {
+      "page": "constructor.html",
+      "value": "Брускетта с лососем"
+    },
+    "constructor.html:64": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:65": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, лосось, "
+    },
+    "constructor.html:66": {
+      "page": "constructor.html",
+      "value": "укроп, соус-барбекю, крем-"
+    },
+    "constructor.html:67": {
+      "page": "constructor.html",
+      "value": "соус, лук-порей, шпинат..."
+    },
+    "constructor.html:68": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:72": {
+      "page": "constructor.html",
+      "value": "Рыбное"
+    },
+    "constructor.html:73": {
+      "page": "constructor.html",
+      "value": "Хит!"
+    },
+    "constructor.html:74": {
+      "page": "constructor.html",
+      "value": "Брускетта с лососем"
+    },
+    "constructor.html:75": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:76": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, лосось, "
+    },
+    "constructor.html:77": {
+      "page": "constructor.html",
+      "value": "укроп, соус-барбекю, крем-"
+    },
+    "constructor.html:78": {
+      "page": "constructor.html",
+      "value": "соус, лук-порей, шпинат..."
+    },
+    "constructor.html:79": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:83": {
+      "page": "constructor.html",
+      "value": "Рыбное"
+    },
+    "constructor.html:84": {
+      "page": "constructor.html",
+      "value": "Хит!"
+    },
+    "constructor.html:85": {
+      "page": "constructor.html",
+      "value": "Брускетта с лососем"
+    },
+    "constructor.html:86": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:87": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, лосось, "
+    },
+    "constructor.html:88": {
+      "page": "constructor.html",
+      "value": "укроп, соус-барбекю, крем-"
+    },
+    "constructor.html:89": {
+      "page": "constructor.html",
+      "value": "соус, лук-порей, шпинат..."
+    },
+    "constructor.html:90": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:94": {
+      "page": "constructor.html",
+      "value": "Рыбное"
+    },
+    "constructor.html:95": {
+      "page": "constructor.html",
+      "value": "Хит!"
+    },
+    "constructor.html:96": {
+      "page": "constructor.html",
+      "value": "Брускетта со свининой"
+    },
+    "constructor.html:97": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:98": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, свинина, "
+    },
+    "constructor.html:99": {
+      "page": "constructor.html",
+      "value": "укроп, соус-барбекю, крем-"
+    },
+    "constructor.html:100": {
+      "page": "constructor.html",
+      "value": "соус, лук-порей, шпинат..."
+    },
+    "constructor.html:101": {
+      "page": "constructor.html",
+      "value": "Мясное"
+    },
+    "constructor.html:102": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:106": {
+      "page": "constructor.html",
+      "value": "Брускетта со свининой"
+    },
+    "constructor.html:107": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:108": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, свинина, "
+    },
+    "constructor.html:109": {
+      "page": "constructor.html",
+      "value": "укроп, соус-барбекю, крем-"
+    },
+    "constructor.html:110": {
+      "page": "constructor.html",
+      "value": "соус, лук-порей, шпинат..."
+    },
+    "constructor.html:111": {
+      "page": "constructor.html",
+      "value": "Мясное"
+    },
+    "constructor.html:112": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:116": {
+      "page": "constructor.html",
+      "value": "Брускетта со свининой"
+    },
+    "constructor.html:117": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:118": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, свинина, "
+    },
+    "constructor.html:119": {
+      "page": "constructor.html",
+      "value": "укроп, соус-барбекю, крем-"
+    },
+    "constructor.html:120": {
+      "page": "constructor.html",
+      "value": "соус, лук-порей, шпинат..."
+    },
+    "constructor.html:121": {
+      "page": "constructor.html",
+      "value": "Мясное"
+    },
+    "constructor.html:122": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:126": {
+      "page": "constructor.html",
+      "value": "Брускетта с креветками"
+    },
+    "constructor.html:127": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:128": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, крем-соус, "
+    },
+    "constructor.html:129": {
+      "page": "constructor.html",
+      "value": "лук-порей, шпинат"
+    },
+    "constructor.html:130": {
+      "page": "constructor.html",
+      "value": "Рыбное"
+    },
+    "constructor.html:131": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:135": {
+      "page": "constructor.html",
+      "value": "Брускетта с креветками"
+    },
+    "constructor.html:136": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:137": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, крем-соус, "
+    },
+    "constructor.html:138": {
+      "page": "constructor.html",
+      "value": "лук-порей, шпинат"
+    },
+    "constructor.html:139": {
+      "page": "constructor.html",
+      "value": "Рыбное"
+    },
+    "constructor.html:140": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:144": {
+      "page": "constructor.html",
+      "value": "Брускетта с креветками"
+    },
+    "constructor.html:145": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:146": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, крем-соус, "
+    },
+    "constructor.html:147": {
+      "page": "constructor.html",
+      "value": "лук-порей, шпинат"
+    },
+    "constructor.html:148": {
+      "page": "constructor.html",
+      "value": "Рыбное"
+    },
+    "constructor.html:149": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:153": {
+      "page": "constructor.html",
+      "value": "Брускетта с томатом"
+    },
+    "constructor.html:154": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:155": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, крем-соус, "
+    },
+    "constructor.html:156": {
+      "page": "constructor.html",
+      "value": "лук-порей, шпинат"
+    },
+    "constructor.html:157": {
+      "page": "constructor.html",
+      "value": "Веган"
+    },
+    "constructor.html:158": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:162": {
+      "page": "constructor.html",
+      "value": "Брускетта с томатом"
+    },
+    "constructor.html:163": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:164": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, крем-соус, "
+    },
+    "constructor.html:165": {
+      "page": "constructor.html",
+      "value": "лук-порей, шпинат"
+    },
+    "constructor.html:166": {
+      "page": "constructor.html",
+      "value": "Веган"
+    },
+    "constructor.html:167": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:171": {
+      "page": "constructor.html",
+      "value": "Брускетта с томатом"
+    },
+    "constructor.html:172": {
+      "page": "constructor.html",
+      "value": "50 г"
+    },
+    "constructor.html:173": {
+      "page": "constructor.html",
+      "value": "Багет, томаты, крем-соус, "
+    },
+    "constructor.html:174": {
+      "page": "constructor.html",
+      "value": "лук-порей, шпинат"
+    },
+    "constructor.html:175": {
+      "page": "constructor.html",
+      "value": "Веган"
+    },
+    "constructor.html:176": {
+      "page": "constructor.html",
+      "value": "2 Br"
+    },
+    "constructor.html:180": {
+      "page": "constructor.html",
+      "value": "Поиск по названию"
+    },
+    "constructor.html:181": {
+      "page": "constructor.html",
+      "value": "Все"
+    },
+    "constructor.html:182": {
+      "page": "constructor.html",
+      "value": "Мясное"
+    },
+    "constructor.html:183": {
+      "page": "constructor.html",
+      "value": "Рыбное"
+    },
+    "constructor.html:184": {
+      "page": "constructor.html",
+      "value": "Острое"
+    },
+    "constructor.html:185": {
+      "page": "constructor.html",
+      "value": "До 3 Br"
+    },
+    "constructor.html:186": {
+      "page": "constructor.html",
+      "value": "Сладкое"
+    },
+    "constructor.html:187": {
+      "page": "constructor.html",
+      "value": "Веган"
+    },
+    "constructor.html:188": {
+      "page": "constructor.html",
+      "value": "Все"
+    },
+    "constructor.html:189": {
+      "page": "constructor.html",
+      "value": "Бургеры"
+    },
+    "constructor.html:190": {
+      "page": "constructor.html",
+      "value": "Канапе"
+    },
+    "constructor.html:191": {
+      "page": "constructor.html",
+      "value": "Бейглы"
+    },
+    "constructor.html:192": {
+      "page": "constructor.html",
+      "value": "Нарезка"
+    },
+    "constructor.html:193": {
+      "page": "constructor.html",
+      "value": "Круассаны"
+    },
+    "constructor.html:194": {
+      "page": "constructor.html",
+      "value": "Аппетайзеры"
+    },
+    "constructor.html:195": {
+      "page": "constructor.html",
+      "value": "Контакты"
+    },
+    "constructor.html:197": {
+      "page": "constructor.html",
+      "value": "ООО "
+    },
+    "constructor.html:198": {
+      "page": "constructor.html",
+      "value": "«Вкусный "
+    },
+    "constructor.html:199": {
+      "page": "constructor.html",
+      "value": "след»"
+    },
+    "constructor.html:201": {
+      "page": "constructor.html",
+      "value": "ООО «Вкусный след»\n"
+    },
+    "constructor.html:202": {
+      "page": "constructor.html",
+      "value": "УНП 193870879, 220021, "
+    },
+    "constructor.html:203": {
+      "page": "constructor.html",
+      "value": "Республика Беларусь,\n"
+    },
+    "constructor.html:204": {
+      "page": "constructor.html",
+      "value": "г. Минск, переулок Бехтерева, "
+    },
+    "constructor.html:205": {
+      "page": "constructor.html",
+      "value": "д. 10/2"
+    },
+    "constructor.html:206": {
+      "page": "constructor.html",
+      "value": "Вкусный След"
+    },
+    "constructor.html:207": {
+      "page": "constructor.html",
+      "value": "О нас"
+    },
+    "constructor.html:208": {
+      "page": "constructor.html",
+      "value": "Оплата и доставка"
+    },
+    "constructor.html:209": {
+      "page": "constructor.html",
+      "value": "Вопрос-ответ"
+    },
+    "constructor.html:210": {
+      "page": "constructor.html",
+      "value": "Отзывы"
+    },
+    "constructor.html:211": {
+      "page": "constructor.html",
+      "value": "Партнерам"
+    },
+    "constructor.html:212": {
+      "page": "constructor.html",
+      "value": "Галерея"
+    },
+    "constructor.html:213": {
+      "page": "constructor.html",
+      "value": "+375 (44) 12-34-567"
+    },
+    "constructor.html:214": {
+      "page": "constructor.html",
+      "value": "Прием заказов с 09:00 до 23:00\n"
+    },
+    "constructor.html:215": {
+      "page": "constructor.html",
+      "value": "Без выходных"
+    },
+    "constructor.html:216": {
+      "page": "constructor.html",
+      "value": "pochta@mail.ru"
+    },
+    "constructor.html:217": {
+      "page": "constructor.html",
+      "value": "Самовывоз: ул Притыцкого 26"
+    },
+    "constructor.html:218": {
+      "page": "constructor.html",
+      "value": "Корзина (1)"
+    },
+    "constructor.html:219": {
+      "page": "constructor.html",
+      "value": "Меню"
+    },
+    "constructor.html:220": {
+      "page": "constructor.html",
+      "value": "Готовые наборы"
+    },
+    "constructor.html:221": {
+      "page": "constructor.html",
+      "value": "Парнерам"
+    },
+    "constructor.html:222": {
+      "page": "constructor.html",
+      "value": "Доставка и оплата"
+    },
+    "constructor.html:223": {
+      "page": "constructor.html",
+      "value": "Кафе"
+    },
+    "constructor.html:224": {
+      "page": "constructor.html",
+      "value": "Вкусный След"
+    },
+    "constructor.html:225": {
+      "page": "constructor.html",
+      "value": "Позвонить нам"
+    },
+    "constructor.html:226": {
+      "page": "constructor.html",
+      "value": "Оставить заявку"
+    },
+    "constructor.html:227": {
+      "page": "constructor.html",
+      "value": "Остались вопросы? Наш менеджер "
+    },
+    "constructor.html:228": {
+      "page": "constructor.html",
+      "value": "свяжется с вами и поможет с "
+    },
+    "constructor.html:229": {
+      "page": "constructor.html",
+      "value": "оформлением и подбором заказа в "
+    },
+    "constructor.html:230": {
+      "page": "constructor.html",
+      "value": "самое ближайшее время!"
+    },
+    "constructor.html:231": {
+      "page": "constructor.html",
+      "value": "Ваше имя"
+    },
+    "constructor.html:232": {
+      "page": "constructor.html",
+      "value": "E-mail"
+    },
+    "constructor.html:233": {
+      "page": "constructor.html",
+      "value": "+375 (...)"
+    },
+    "constructor.html:234": {
+      "page": "constructor.html",
+      "value": "*"
+    },
+    "constructor.html:235": {
+      "page": "constructor.html",
+      "value": "Комментарий"
+    },
+    "constructor.html:236": {
+      "page": "constructor.html",
+      "value": "Отправить"
+    },
+    "constructor.html:237": {
+      "page": "constructor.html",
+      "value": "*"
+    },
+    "constructor.html:238": {
+      "page": "constructor.html",
+      "value": "Я принимаю пользовательское соглашение"
+    },
+    "constructor.html:239": {
+      "page": "constructor.html",
+      "value": "Я согласен на обработку и хранение моих "
+    },
+    "constructor.html:240": {
+      "page": "constructor.html",
+      "value": "персональных данных"
+    },
+    "boxes.html:1": {
+      "page": "boxes.html",
+      "value": "Фудбокс Офисный"
+    },
+    "boxes.html:2": {
+      "page": "boxes.html",
+      "value": "1350 г"
+    },
+    "boxes.html:3": {
+      "page": "boxes.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "boxes.html:4": {
+      "page": "boxes.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "boxes.html:5": {
+      "page": "boxes.html",
+      "value": "Канапе с ветчиной и мягким "
+    },
+    "boxes.html:6": {
+      "page": "boxes.html",
+      "value": "сыром\n"
+    },
+    "boxes.html:7": {
+      "page": "boxes.html",
+      "value": "Тартин с фуа-гра и вишнёвым "
+    },
+    "boxes.html:8": {
+      "page": "boxes.html",
+      "value": "компоте \n"
+    },
+    "boxes.html:9": {
+      "page": "boxes.html",
+      "value": "Боссче с лососем\n"
+    },
+    "boxes.html:10": {
+      "page": "boxes.html",
+      "value": "Боссче с цыпленком карри\n"
+    },
+    "boxes.html:11": {
+      "page": "boxes.html",
+      "value": "Канапе с вяленым черри и "
+    },
+    "boxes.html:12": {
+      "page": "boxes.html",
+      "value": "салями"
+    },
+    "boxes.html:13": {
+      "page": "boxes.html",
+      "value": "......7 шт\n"
+    },
+    "boxes.html:15": {
+      "page": "boxes.html",
+      "value": ".......7 шт\n"
+    },
+    "boxes.html:17": {
+      "page": "boxes.html",
+      "value": "............7 шт\n"
+    },
+    "boxes.html:18": {
+      "page": "boxes.html",
+      "value": "............7 шт\n"
+    },
+    "boxes.html:19": {
+      "page": "boxes.html",
+      "value": "............7 шт"
+    },
+    "boxes.html:20": {
+      "page": "boxes.html",
+      "value": "ХИТ!"
+    },
+    "boxes.html:23": {
+      "page": "boxes.html",
+      "value": "250 Br"
+    },
+    "boxes.html:27": {
+      "page": "boxes.html",
+      "value": "Фудбокс Фруктовый"
+    },
+    "boxes.html:28": {
+      "page": "boxes.html",
+      "value": "1350 г"
+    },
+    "boxes.html:29": {
+      "page": "boxes.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "boxes.html:30": {
+      "page": "boxes.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "boxes.html:31": {
+      "page": "boxes.html",
+      "value": "Канапе с ветчиной и мягким "
+    },
+    "boxes.html:32": {
+      "page": "boxes.html",
+      "value": "сыром\n"
+    },
+    "boxes.html:33": {
+      "page": "boxes.html",
+      "value": "Тартин с фуа-гра и вишнёвым "
+    },
+    "boxes.html:34": {
+      "page": "boxes.html",
+      "value": "компоте \n"
+    },
+    "boxes.html:35": {
+      "page": "boxes.html",
+      "value": "Боссче с лососем\n"
+    },
+    "boxes.html:36": {
+      "page": "boxes.html",
+      "value": "Боссче с цыпленком карри\n"
+    },
+    "boxes.html:37": {
+      "page": "boxes.html",
+      "value": "Канапе с вяленым черри и "
+    },
+    "boxes.html:38": {
+      "page": "boxes.html",
+      "value": "салями"
+    },
+    "boxes.html:39": {
+      "page": "boxes.html",
+      "value": "......7 шт\n"
+    },
+    "boxes.html:41": {
+      "page": "boxes.html",
+      "value": ".......7 шт\n"
+    },
+    "boxes.html:43": {
+      "page": "boxes.html",
+      "value": "............7 шт\n"
+    },
+    "boxes.html:44": {
+      "page": "boxes.html",
+      "value": "............7 шт\n"
+    },
+    "boxes.html:45": {
+      "page": "boxes.html",
+      "value": "............7 шт"
+    },
+    "boxes.html:46": {
+      "page": "boxes.html",
+      "value": "250 Br"
+    },
+    "boxes.html:52": {
+      "page": "boxes.html",
+      "value": "Фудбокс Рыбный"
+    },
+    "boxes.html:53": {
+      "page": "boxes.html",
+      "value": "1350 г"
+    },
+    "boxes.html:54": {
+      "page": "boxes.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "boxes.html:55": {
+      "page": "boxes.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "boxes.html:56": {
+      "page": "boxes.html",
+      "value": "Канапе с ветчиной и мягким "
+    },
+    "boxes.html:57": {
+      "page": "boxes.html",
+      "value": "сыром\n"
+    },
+    "boxes.html:58": {
+      "page": "boxes.html",
+      "value": "Тартин с фуа-гра и вишнёвым "
+    },
+    "boxes.html:59": {
+      "page": "boxes.html",
+      "value": "компоте \n"
+    },
+    "boxes.html:60": {
+      "page": "boxes.html",
+      "value": "Боссче с лососем\n"
+    },
+    "boxes.html:61": {
+      "page": "boxes.html",
+      "value": "Боссче с цыпленком карри\n"
+    },
+    "boxes.html:62": {
+      "page": "boxes.html",
+      "value": "Канапе с вяленым черри и "
+    },
+    "boxes.html:63": {
+      "page": "boxes.html",
+      "value": "салями"
+    },
+    "boxes.html:64": {
+      "page": "boxes.html",
+      "value": "......7 шт\n"
+    },
+    "boxes.html:66": {
+      "page": "boxes.html",
+      "value": ".......7 шт\n"
+    },
+    "boxes.html:68": {
+      "page": "boxes.html",
+      "value": "............7 шт\n"
+    },
+    "boxes.html:69": {
+      "page": "boxes.html",
+      "value": "............7 шт\n"
+    },
+    "boxes.html:70": {
+      "page": "boxes.html",
+      "value": "............7 шт"
+    },
+    "boxes.html:71": {
+      "page": "boxes.html",
+      "value": "250 Br"
+    },
+    "boxes.html:77": {
+      "page": "boxes.html",
+      "value": "Фудбокс Офисный"
+    },
+    "boxes.html:78": {
+      "page": "boxes.html",
+      "value": "1350 г"
+    },
+    "boxes.html:79": {
+      "page": "boxes.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "boxes.html:80": {
+      "page": "boxes.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "boxes.html:81": {
+      "page": "boxes.html",
+      "value": "Канапе с ветчиной и мягким "
+    },
+    "boxes.html:82": {
+      "page": "boxes.html",
+      "value": "сыром\n"
+    },
+    "boxes.html:83": {
+      "page": "boxes.html",
+      "value": "Тартин с фуа-гра и вишнёвым "
+    },
+    "boxes.html:84": {
+      "page": "boxes.html",
+      "value": "компоте \n"
+    },
+    "boxes.html:85": {
+      "page": "boxes.html",
+      "value": "Боссче с лососем\n"
+    },
+    "boxes.html:86": {
+      "page": "boxes.html",
+      "value": "Боссче с цыпленком карри\n"
+    },
+    "boxes.html:87": {
+      "page": "boxes.html",
+      "value": "Канапе с вяленым черри и "
+    },
+    "boxes.html:88": {
+      "page": "boxes.html",
+      "value": "салями\n"
+    },
+    "boxes.html:89": {
+      "page": "boxes.html",
+      "value": "Аппетайзер с маринованным "
+    },
+    "boxes.html:90": {
+      "page": "boxes.html",
+      "value": "перцем и муссом из "
+    },
+    "boxes.html:91": {
+      "page": "boxes.html",
+      "value": "кедровых орешков\n"
+    },
+    "boxes.html:92": {
+      "page": "boxes.html",
+      "value": "Аппетайзер с рваной курицей "
+    },
+    "boxes.html:93": {
+      "page": "boxes.html",
+      "value": "и пивной карамелью \n"
+    },
+    "boxes.html:94": {
+      "page": "boxes.html",
+      "value": "......7 шт\n"
+    },
+    "boxes.html:96": {
+      "page": "boxes.html",
+      "value": ".......7 шт\n"
+    },
+    "boxes.html:98": {
+      "page": "boxes.html",
+      "value": "........7 шт\n"
+    },
+    "boxes.html:99": {
+      "page": "boxes.html",
+      "value": "........7 шт\n"
+    },
+    "boxes.html:100": {
+      "page": "boxes.html",
+      "value": "........7 шт\n"
+    },
+    "boxes.html:102": {
+      "page": "boxes.html",
+      "value": "........7 шт\n"
+    },
+    "boxes.html:105": {
+      "page": "boxes.html",
+      "value": "...7 шт"
+    },
+    "boxes.html:108": {
+      "page": "boxes.html",
+      "value": "250 Br"
+    },
+    "boxes.html:112": {
+      "page": "boxes.html",
+      "value": "Фудбокс Домашний"
+    },
+    "boxes.html:113": {
+      "page": "boxes.html",
+      "value": "1350 г"
+    },
+    "boxes.html:114": {
+      "page": "boxes.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "boxes.html:115": {
+      "page": "boxes.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "boxes.html:116": {
+      "page": "boxes.html",
+      "value": "Канапе с ветчиной и мягким "
+    },
+    "boxes.html:117": {
+      "page": "boxes.html",
+      "value": "сыром\n"
+    },
+    "boxes.html:118": {
+      "page": "boxes.html",
+      "value": "Тартин с фуа-гра и вишнёвым "
+    },
+    "boxes.html:119": {
+      "page": "boxes.html",
+      "value": "компоте \n"
+    },
+    "boxes.html:120": {
+      "page": "boxes.html",
+      "value": "Боссче с лососем\n"
+    },
+    "boxes.html:121": {
+      "page": "boxes.html",
+      "value": "Боссче с цыпленком карри\n"
+    },
+    "boxes.html:122": {
+      "page": "boxes.html",
+      "value": "Канапе с вяленым черри и "
+    },
+    "boxes.html:123": {
+      "page": "boxes.html",
+      "value": "салями"
+    },
+    "boxes.html:124": {
+      "page": "boxes.html",
+      "value": "......7 шт\n"
+    },
+    "boxes.html:126": {
+      "page": "boxes.html",
+      "value": ".......7 шт\n"
+    },
+    "boxes.html:128": {
+      "page": "boxes.html",
+      "value": "............7 шт\n"
+    },
+    "boxes.html:129": {
+      "page": "boxes.html",
+      "value": "............7 шт\n"
+    },
+    "boxes.html:130": {
+      "page": "boxes.html",
+      "value": "............7 шт"
+    },
+    "boxes.html:131": {
+      "page": "boxes.html",
+      "value": "250 Br"
+    },
+    "boxes.html:135": {
+      "page": "boxes.html",
+      "value": "ХИТ!"
+    },
+    "boxes.html:138": {
+      "page": "boxes.html",
+      "value": "Фудбокс Офисный"
+    },
+    "boxes.html:139": {
+      "page": "boxes.html",
+      "value": "1350 г"
+    },
+    "boxes.html:140": {
+      "page": "boxes.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "boxes.html:141": {
+      "page": "boxes.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "boxes.html:142": {
+      "page": "boxes.html",
+      "value": "Канапе с ветчиной и мягким "
+    },
+    "boxes.html:143": {
+      "page": "boxes.html",
+      "value": "сыром\n"
+    },
+    "boxes.html:144": {
+      "page": "boxes.html",
+      "value": "Тартин с фуа-гра и вишнёвым "
+    },
+    "boxes.html:145": {
+      "page": "boxes.html",
+      "value": "компоте \n"
+    },
+    "boxes.html:146": {
+      "page": "boxes.html",
+      "value": "Боссче с лососем\n"
+    },
+    "boxes.html:147": {
+      "page": "boxes.html",
+      "value": "Боссче с цыпленком карри\n"
+    },
+    "boxes.html:148": {
+      "page": "boxes.html",
+      "value": "Канапе с вяленым черри и "
+    },
+    "boxes.html:149": {
+      "page": "boxes.html",
+      "value": "салями"
+    },
+    "boxes.html:150": {
+      "page": "boxes.html",
+      "value": "......7 шт\n"
+    },
+    "boxes.html:152": {
+      "page": "boxes.html",
+      "value": ".......7 шт\n"
+    },
+    "boxes.html:154": {
+      "page": "boxes.html",
+      "value": "............7 шт\n"
+    },
+    "boxes.html:155": {
+      "page": "boxes.html",
+      "value": "............7 шт\n"
+    },
+    "boxes.html:156": {
+      "page": "boxes.html",
+      "value": "............7 шт"
+    },
+    "boxes.html:157": {
+      "page": "boxes.html",
+      "value": "ХИТ!"
+    },
+    "boxes.html:160": {
+      "page": "boxes.html",
+      "value": "250 Br"
+    },
+    "boxes.html:164": {
+      "page": "boxes.html",
+      "value": "Готовые фудбоксы"
+    },
+    "boxes.html:165": {
+      "page": "boxes.html",
+      "value": "Ничего не нужно придумывать: в боксе уже всё есть.\n"
+    },
+    "boxes.html:166": {
+      "page": "boxes.html",
+      "value": "Просто выберите подходящий.\n"
+    },
+    "boxes.html:169": {
+      "page": "boxes.html",
+      "value": "На главную"
+    },
+    "boxes.html:170": {
+      "page": "boxes.html",
+      "value": "Все"
+    },
+    "boxes.html:171": {
+      "page": "boxes.html",
+      "value": "Мясное"
+    },
+    "boxes.html:172": {
+      "page": "boxes.html",
+      "value": "Рыбное"
+    },
+    "boxes.html:173": {
+      "page": "boxes.html",
+      "value": "Детское "
+    },
+    "boxes.html:174": {
+      "page": "boxes.html",
+      "value": "До 3 Br"
+    },
+    "boxes.html:175": {
+      "page": "boxes.html",
+      "value": "Веган"
+    },
+    "boxes.html:176": {
+      "page": "boxes.html",
+      "value": "Контакты"
+    },
+    "boxes.html:178": {
+      "page": "boxes.html",
+      "value": "ООО "
+    },
+    "boxes.html:179": {
+      "page": "boxes.html",
+      "value": "«Вкусный "
+    },
+    "boxes.html:180": {
+      "page": "boxes.html",
+      "value": "след»"
+    },
+    "boxes.html:182": {
+      "page": "boxes.html",
+      "value": "ООО «Вкусный след»\n"
+    },
+    "boxes.html:183": {
+      "page": "boxes.html",
+      "value": "УНП 193870879, 220021, "
+    },
+    "boxes.html:184": {
+      "page": "boxes.html",
+      "value": "Республика Беларусь,\n"
+    },
+    "boxes.html:185": {
+      "page": "boxes.html",
+      "value": "г. Минск, переулок Бехтерева, "
+    },
+    "boxes.html:186": {
+      "page": "boxes.html",
+      "value": "д. 10/2"
+    },
+    "boxes.html:187": {
+      "page": "boxes.html",
+      "value": "Вкусный След"
+    },
+    "boxes.html:188": {
+      "page": "boxes.html",
+      "value": "О нас"
+    },
+    "boxes.html:189": {
+      "page": "boxes.html",
+      "value": "Оплата и доставка"
+    },
+    "boxes.html:190": {
+      "page": "boxes.html",
+      "value": "Вопрос-ответ"
+    },
+    "boxes.html:191": {
+      "page": "boxes.html",
+      "value": "Отзывы"
+    },
+    "boxes.html:192": {
+      "page": "boxes.html",
+      "value": "Партнерам"
+    },
+    "boxes.html:193": {
+      "page": "boxes.html",
+      "value": "Галерея"
+    },
+    "boxes.html:194": {
+      "page": "boxes.html",
+      "value": "+375 (44) 12-34-567"
+    },
+    "boxes.html:195": {
+      "page": "boxes.html",
+      "value": "Прием заказов с 09:00 до 23:00\n"
+    },
+    "boxes.html:196": {
+      "page": "boxes.html",
+      "value": "Без выходных"
+    },
+    "boxes.html:197": {
+      "page": "boxes.html",
+      "value": "pochta@mail.ru"
+    },
+    "boxes.html:198": {
+      "page": "boxes.html",
+      "value": "Самовывоз: ул Притыцкого 26"
+    },
+    "boxes.html:199": {
+      "page": "boxes.html",
+      "value": "Оставить заявку"
+    },
+    "boxes.html:200": {
+      "page": "boxes.html",
+      "value": "Остались вопросы? Наш менеджер "
+    },
+    "boxes.html:201": {
+      "page": "boxes.html",
+      "value": "свяжется с вами и поможет с "
+    },
+    "boxes.html:202": {
+      "page": "boxes.html",
+      "value": "оформлением и подбором заказа в "
+    },
+    "boxes.html:203": {
+      "page": "boxes.html",
+      "value": "самое ближайшее время!"
+    },
+    "boxes.html:204": {
+      "page": "boxes.html",
+      "value": "Ваше имя"
+    },
+    "boxes.html:205": {
+      "page": "boxes.html",
+      "value": "E-mail"
+    },
+    "boxes.html:206": {
+      "page": "boxes.html",
+      "value": "+375 (...)"
+    },
+    "boxes.html:207": {
+      "page": "boxes.html",
+      "value": "*"
+    },
+    "boxes.html:208": {
+      "page": "boxes.html",
+      "value": "Комментарий"
+    },
+    "boxes.html:209": {
+      "page": "boxes.html",
+      "value": "Отправить"
+    },
+    "boxes.html:210": {
+      "page": "boxes.html",
+      "value": "*"
+    },
+    "boxes.html:211": {
+      "page": "boxes.html",
+      "value": "Я принимаю пользовательское соглашение"
+    },
+    "boxes.html:212": {
+      "page": "boxes.html",
+      "value": "Я согласен на обработку и хранение моих "
+    },
+    "boxes.html:213": {
+      "page": "boxes.html",
+      "value": "персональных данных"
+    },
+    "boxes.html:214": {
+      "page": "boxes.html",
+      "value": "Корзина (1)"
+    },
+    "boxes.html:215": {
+      "page": "boxes.html",
+      "value": "Меню"
+    },
+    "boxes.html:216": {
+      "page": "boxes.html",
+      "value": "Готовые наборы"
+    },
+    "boxes.html:217": {
+      "page": "boxes.html",
+      "value": "Парнерам"
+    },
+    "boxes.html:218": {
+      "page": "boxes.html",
+      "value": "Доставка и оплата"
+    },
+    "boxes.html:219": {
+      "page": "boxes.html",
+      "value": "Кафе"
+    },
+    "boxes.html:220": {
+      "page": "boxes.html",
+      "value": "Вкусный След"
+    },
+    "boxes.html:221": {
+      "page": "boxes.html",
+      "value": "Позвонить нам"
+    },
+    "product.html:1": {
+      "page": "product.html",
+      "value": "Бокс Праздничный"
+    },
+    "product.html:2": {
+      "page": "product.html",
+      "value": "850 г"
+    },
+    "product.html:3": {
+      "page": "product.html",
+      "value": "Вес: "
+    },
+    "product.html:5": {
+      "page": "product.html",
+      "value": "г\n"
+    },
+    "product.html:6": {
+      "page": "product.html",
+      "value": "Вес "
+    },
+    "product.html:7": {
+      "page": "product.html",
+      "value": "упаковки: "
+    },
+    "product.html:9": {
+      "page": "product.html",
+      "value": "г\n"
+    },
+    "product.html:10": {
+      "page": "product.html",
+      "value": "Упаковка: "
+    },
+    "product.html:11": {
+      "page": "product.html",
+      "value": "картонный "
+    },
+    "product.html:12": {
+      "page": "product.html",
+      "value": "бокс\n"
+    },
+    "product.html:13": {
+      "page": "product.html",
+      "value": "Порция: "
+    },
+    "product.html:15": {
+      "page": "product.html",
+      "value": "шт"
+    },
+    "product.html:16": {
+      "page": "product.html",
+      "value": "Состав:"
+    },
+    "product.html:17": {
+      "page": "product.html",
+      "value": "КБЖУ: 12/14/16 на 100г"
+    },
+    "product.html:18": {
+      "page": "product.html",
+      "value": "200 Br"
+    },
+    "product.html:23": {
+      "page": "product.html",
+      "value": "Канапе с ветчиной и мягким сыром\n"
+    },
+    "product.html:24": {
+      "page": "product.html",
+      "value": "Тартин с фуа-гра и вишнёвым компоте \n"
+    },
+    "product.html:25": {
+      "page": "product.html",
+      "value": "Боссче с лососем\n"
+    },
+    "product.html:26": {
+      "page": "product.html",
+      "value": "Боссче с цыпленком карри\n"
+    },
+    "product.html:27": {
+      "page": "product.html",
+      "value": "Канапе с вяленым черри и салями"
+    },
+    "product.html:28": {
+      "page": "product.html",
+      "value": "......7 шт\n"
+    },
+    "product.html:29": {
+      "page": "product.html",
+      "value": ".......7 шт\n"
+    },
+    "product.html:30": {
+      "page": "product.html",
+      "value": "............7 шт\n"
+    },
+    "product.html:31": {
+      "page": "product.html",
+      "value": "............7 шт\n"
+    },
+    "product.html:32": {
+      "page": "product.html",
+      "value": "............7 шт"
+    },
+    "product.html:33": {
+      "page": "product.html",
+      "value": "С этим товаром также покупают:"
+    },
+    "product.html:34": {
+      "page": "product.html",
+      "value": "Вернуться назад"
+    },
+    "product.html:37": {
+      "page": "product.html",
+      "value": "Фудбокс Фруктовый"
+    },
+    "product.html:38": {
+      "page": "product.html",
+      "value": "1350 г"
+    },
+    "product.html:39": {
+      "page": "product.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "product.html:40": {
+      "page": "product.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "product.html:41": {
+      "page": "product.html",
+      "value": "250 Br"
+    },
+    "product.html:45": {
+      "page": "product.html",
+      "value": "Фудбокс Рыбный"
+    },
+    "product.html:46": {
+      "page": "product.html",
+      "value": "1350 г"
+    },
+    "product.html:47": {
+      "page": "product.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "product.html:48": {
+      "page": "product.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "product.html:49": {
+      "page": "product.html",
+      "value": "250 Br"
+    },
+    "product.html:53": {
+      "page": "product.html",
+      "value": "Фудбокс Домашний"
+    },
+    "product.html:54": {
+      "page": "product.html",
+      "value": "1350 г"
+    },
+    "product.html:55": {
+      "page": "product.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "product.html:56": {
+      "page": "product.html",
+      "value": "5 видов закусок • 35 штук"
+    },
+    "product.html:57": {
+      "page": "product.html",
+      "value": "250 Br"
+    },
+    "product.html:61": {
+      "page": "product.html",
+      "value": "ХИТ!"
+    },
+    "product.html:62": {
+      "page": "product.html",
+      "value": "Контакты"
+    },
+    "product.html:64": {
+      "page": "product.html",
+      "value": "ООО "
+    },
+    "product.html:65": {
+      "page": "product.html",
+      "value": "«Вкусный "
+    },
+    "product.html:66": {
+      "page": "product.html",
+      "value": "след»"
+    },
+    "product.html:68": {
+      "page": "product.html",
+      "value": "ООО «Вкусный след»\n"
+    },
+    "product.html:69": {
+      "page": "product.html",
+      "value": "УНП 193870879, 220021, "
+    },
+    "product.html:70": {
+      "page": "product.html",
+      "value": "Республика Беларусь,\n"
+    },
+    "product.html:71": {
+      "page": "product.html",
+      "value": "г. Минск, переулок Бехтерева, "
+    },
+    "product.html:72": {
+      "page": "product.html",
+      "value": "д. 10/2"
+    },
+    "product.html:73": {
+      "page": "product.html",
+      "value": "Вкусный След"
+    },
+    "product.html:74": {
+      "page": "product.html",
+      "value": "О нас"
+    },
+    "product.html:75": {
+      "page": "product.html",
+      "value": "Оплата и доставка"
+    },
+    "product.html:76": {
+      "page": "product.html",
+      "value": "Вопрос-ответ"
+    },
+    "product.html:77": {
+      "page": "product.html",
+      "value": "Отзывы"
+    },
+    "product.html:78": {
+      "page": "product.html",
+      "value": "Партнерам"
+    },
+    "product.html:79": {
+      "page": "product.html",
+      "value": "Галерея"
+    },
+    "product.html:80": {
+      "page": "product.html",
+      "value": "+375 (44) 12-34-567"
+    },
+    "product.html:81": {
+      "page": "product.html",
+      "value": "Прием заказов с 09:00 до 23:00\n"
+    },
+    "product.html:82": {
+      "page": "product.html",
+      "value": "Без выходных"
+    },
+    "product.html:83": {
+      "page": "product.html",
+      "value": "pochta@mail.ru"
+    },
+    "product.html:84": {
+      "page": "product.html",
+      "value": "Самовывоз: ул Притыцкого 26"
+    },
+    "product.html:85": {
+      "page": "product.html",
+      "value": "Корзина (1)"
+    },
+    "product.html:86": {
+      "page": "product.html",
+      "value": "Меню"
+    },
+    "product.html:87": {
+      "page": "product.html",
+      "value": "Готовые наборы"
+    },
+    "product.html:88": {
+      "page": "product.html",
+      "value": "Парнерам"
+    },
+    "product.html:89": {
+      "page": "product.html",
+      "value": "Доставка и оплата"
+    },
+    "product.html:90": {
+      "page": "product.html",
+      "value": "Кафе"
+    },
+    "product.html:91": {
+      "page": "product.html",
+      "value": "Вкусный След"
+    },
+    "product.html:92": {
+      "page": "product.html",
+      "value": "Позвонить нам"
+    }
+  },
+  "images": {
+    "public/assets/image23_230_21.png": "public/assets/image23_230_21.png",
+    "public/assets/image0_230_21.png": "public/assets/image0_230_21.png",
+    "public/assets/image1_230_21.png": "public/assets/image1_230_21.png",
+    "public/assets/image2_230_21.png": "public/assets/image2_230_21.png",
+    "public/assets/image3_230_21.png": "public/assets/image3_230_21.png",
+    "public/assets/image4_230_21.png": "public/assets/image4_230_21.png",
+    "public/assets/image5_230_21.png": "public/assets/image5_230_21.png",
+    "public/assets/image6_230_21.png": "public/assets/image6_230_21.png",
+    "public/assets/image7_230_21.png": "public/assets/image7_230_21.png",
+    "public/assets/image8_230_21.png": "public/assets/image8_230_21.png",
+    "public/assets/image9_230_21.png": "public/assets/image9_230_21.png",
+    "public/assets/image10_230_21.png": "public/assets/image10_230_21.png",
+    "public/assets/image11_230_21.jpg": "public/assets/image11_230_21.jpg",
+    "public/assets/image12_230_21.png": "public/assets/image12_230_21.png",
+    "public/assets/image13_230_21.png": "public/assets/image13_230_21.png",
+    "public/assets/image14_230_21.png": "public/assets/image14_230_21.png",
+    "public/assets/image15_230_21.png": "public/assets/image15_230_21.png",
+    "public/assets/image16_230_21.png": "public/assets/image16_230_21.png",
+    "public/assets/image17_230_21.png": "public/assets/image17_230_21.png",
+    "public/assets/image18_230_21.png": "public/assets/image18_230_21.png",
+    "public/assets/image19_230_21.png": "public/assets/image19_230_21.png",
+    "public/assets/image20_230_21.png": "public/assets/image20_230_21.png",
+    "public/assets/image21_230_21.png": "public/assets/image21_230_21.png",
+    "public/assets/image22_230_21.png": "public/assets/image22_230_21.png",
+    "public/assets/image0_236_381.png": "public/assets/image0_236_381.png",
+    "public/assets/image1_236_381.png": "public/assets/image1_236_381.png",
+    "public/assets/image2_236_381.png": "public/assets/image2_236_381.png",
+    "public/assets/image3_236_381.png": "public/assets/image3_236_381.png",
+    "public/assets/image4_236_381.png": "public/assets/image4_236_381.png",
+    "public/assets/image5_236_381.png": "public/assets/image5_236_381.png",
+    "public/assets/image0_234_31.png": "public/assets/image0_234_31.png",
+    "public/assets/image1_234_31.png": "public/assets/image1_234_31.png",
+    "public/assets/image2_234_31.png": "public/assets/image2_234_31.png",
+    "public/assets/image3_234_31.png": "public/assets/image3_234_31.png",
+    "public/assets/image4_234_31.png": "public/assets/image4_234_31.png",
+    "public/assets/image5_234_31.png": "public/assets/image5_234_31.png",
+    "public/assets/image0_238_949.png": "public/assets/image0_238_949.png",
+    "public/assets/image1_238_949.png": "public/assets/image1_238_949.png",
+    "public/assets/image2_238_949.png": "public/assets/image2_238_949.png"
+  },
+  "products": {
+    "tomato": {
+      "name": "Брускетта с томатом",
+      "price": 2,
+      "min": 5,
+      "tag": "Веган",
+      "kind": "Брускетты",
+      "image": "public/assets/image0_230_21.png",
+      "tags": [
+        "Веган"
+      ],
+      "demoMetadata": true,
+      "demoTags": [
+        "Детское"
+      ],
+      "demoKinds": [
+        "Бургеры"
+      ]
+    },
+    "beef": {
+      "name": "Брускетта с говядиной",
+      "price": 2,
+      "min": 5,
+      "tag": "Мясное",
+      "kind": "Брускетты",
+      "image": "public/assets/image1_230_21.png",
+      "tags": [
+        "Мясное"
+      ],
+      "demoMetadata": true,
+      "demoTags": [
+        "Острое"
+      ],
+      "demoKinds": [
+        "Бейглы"
+      ]
+    },
+    "salmon": {
+      "name": "Брускетта с лососем",
+      "price": 2,
+      "min": 5,
+      "tag": "Рыбное",
+      "kind": "Брускетты",
+      "image": "public/assets/image2_230_21.png",
+      "tags": [
+        "Рыбное"
+      ],
+      "demoMetadata": true,
+      "demoTags": [
+        "Острое"
+      ],
+      "demoKinds": [
+        "Нарезка"
+      ]
+    },
+    "pork": {
+      "name": "Брускетта со свининой",
+      "price": 2,
+      "min": 5,
+      "tag": "Мясное",
+      "kind": "Брускетты",
+      "image": "public/assets/image3_230_21.png",
+      "tags": [
+        "Мясное"
+      ],
+      "demoMetadata": true,
+      "demoTags": [],
+      "demoKinds": [
+        "Круассаны"
+      ]
+    },
+    "shrimp": {
+      "name": "Брускетта с креветками",
+      "price": 2,
+      "min": 5,
+      "tag": "Рыбное",
+      "kind": "Брускетты",
+      "image": "public/assets/image4_230_21.png",
+      "tags": [
+        "Рыбное"
+      ],
+      "demoMetadata": true,
+      "demoTags": [
+        "Сладкое"
+      ],
+      "demoKinds": [
+        "Канапе"
+      ]
+    },
+    "tomato2": {
+      "name": "Брускетта с томатом",
+      "price": 2,
+      "min": 5,
+      "tag": "Веган",
+      "kind": "Брускетты",
+      "image": "public/assets/image5_230_21.png",
+      "tags": [
+        "Веган"
+      ],
+      "demoMetadata": true,
+      "demoTags": [
+        "Фруктовое"
+      ],
+      "demoKinds": [
+        "Аппетайзеры"
+      ]
+    },
+    "newyear": {
+      "name": "Фудбокс Новогодний",
+      "price": 250,
+      "min": 1,
+      "tag": "Рыбное",
+      "kind": "Фудбоксы",
+      "image": "public/assets/image6_230_21.png",
+      "tags": [
+        "Рыбное"
+      ],
+      "demoMetadata": true,
+      "demoTags": [],
+      "demoKinds": []
+    },
+    "march": {
+      "name": "Фудбокс 8-е Марта",
+      "price": 250,
+      "min": 1,
+      "tag": "Мясное",
+      "kind": "Фудбоксы",
+      "image": "public/assets/image7_230_21.png",
+      "tags": [
+        "Мясное"
+      ],
+      "demoMetadata": true,
+      "demoTags": [
+        "Фруктовое",
+        "Острое"
+      ],
+      "demoKinds": []
+    },
+    "office": {
+      "name": "Фудбокс Офисный",
+      "price": 250,
+      "min": 1,
+      "tag": "Мясное",
+      "kind": "Фудбоксы",
+      "image": "public/assets/image0_234_31.png",
+      "tags": [
+        "Мясное"
+      ],
+      "demoMetadata": true,
+      "demoTags": [],
+      "demoKinds": []
+    },
+    "fruit": {
+      "name": "Фудбокс Фруктовый",
+      "price": 250,
+      "min": 1,
+      "tag": "Веган",
+      "kind": "Фудбоксы",
+      "image": "public/assets/image1_234_31.png",
+      "tags": [
+        "Веган",
+        "Фруктовое",
+        "Сладкое"
+      ],
+      "demoMetadata": true,
+      "demoTags": [
+        "Детское"
+      ],
+      "demoKinds": []
+    },
+    "fish": {
+      "name": "Фудбокс Рыбный",
+      "price": 250,
+      "min": 1,
+      "tag": "Рыбное",
+      "kind": "Фудбоксы",
+      "image": "public/assets/image2_234_31.png",
+      "tags": [
+        "Рыбное"
+      ],
+      "demoMetadata": true,
+      "demoTags": [
+        "Острое"
+      ],
+      "demoKinds": []
+    },
+    "office2": {
+      "name": "Фудбокс Офисный",
+      "price": 250,
+      "min": 1,
+      "tag": "Рыбное",
+      "kind": "Фудбоксы",
+      "image": "public/assets/image3_234_31.png",
+      "tags": [
+        "Рыбное"
+      ],
+      "demoMetadata": true,
+      "demoTags": [],
+      "demoKinds": []
+    },
+    "homebox": {
+      "name": "Фудбокс Домашний",
+      "price": 250,
+      "min": 1,
+      "tag": "Рыбное",
+      "kind": "Фудбоксы",
+      "image": "public/assets/image4_234_31.png",
+      "tags": [
+        "Рыбное"
+      ],
+      "demoMetadata": true,
+      "demoTags": [],
+      "demoKinds": []
+    },
+    "office3": {
+      "name": "Фудбокс Офисный",
+      "price": 250,
+      "min": 1,
+      "tag": "Мясное",
+      "kind": "Фудбоксы",
+      "image": "public/assets/image5_234_31.png",
+      "tags": [
+        "Мясное"
+      ],
+      "demoMetadata": true,
+      "demoTags": [
+        "Острое"
+      ],
+      "demoKinds": []
+    },
+    "festive": {
+      "name": "Бокс Праздничный",
+      "price": 200,
+      "min": 1,
+      "tag": "Рыбное",
+      "kind": "Фудбоксы",
+      "image": "public/assets/image0_238_949.png",
+      "tags": [
+        "Рыбное"
+      ],
+      "demoMetadata": true,
+      "demoTags": [
+        "Сладкое"
+      ],
+      "demoKinds": []
+    }
+  },
+  "ui": {
+    "Мобильная версия сайта": "Мобильная версия сайта",
+    "Фудбоксы": "Фудбоксы",
+    "Все": "Все",
+    "Брускетты": "Брускетты",
+    "Бургеры": "Бургеры",
+    "Канапе": "Канапе",
+    "Бейглы": "Бейглы",
+    "Нарезка": "Нарезка",
+    "Аппетайзеры": "Аппетайзеры",
+    "Круассаны": "Круассаны",
+    "Мясное": "Мясное",
+    "Рыбное": "Рыбное",
+    "Веган": "Веган",
+    "Острое": "Острое",
+    "Фруктовое": "Фруктовое",
+    "Детское": "Детское",
+    "Сладкое": "Сладкое",
+    "Вкусный След": "Вкусный След",
+    "Открыть корзину": "Открыть корзину",
+    "Открыть меню": "Открыть меню",
+    "Меню-конструктор": "Меню-конструктор",
+    "Готовые наборы": "Готовые наборы",
+    "Партнерам": "Партнерам",
+    "Доставка и оплата": "Доставка и оплата",
+    "Контакты": "Контакты",
+    "⌖  Самовывоз: ул. Притыцкого 26": "⌖  Самовывоз: ул. Притыцкого 26",
+    "Состав уточняйте у менеджера": "Состав уточняйте у менеджера",
+    "Уменьшить количество: ": "Уменьшить количество: ",
+    "Увеличить количество: ": "Увеличить количество: ",
+    "В корзину: ": "В корзину: ",
+    "Подробнее: ": "Подробнее: ",
+    "От ": "От ",
+    " шт.": " шт.",
+    "От 1 шт.": "От 1 шт.",
+    "В корзину": "В корзину",
+    "До 3 Br": "До 3 Br",
+    "Листай  →": "Листай  →",
+    "Мясные": "Мясные",
+    "Рыбные": "Рыбные",
+    "Острые": "Острые",
+    "Сортировка: по умолчанию": "Сортировка: по умолчанию",
+    "Сортировка по типу блюда: ": "Сортировка по типу блюда: ",
+    "Поиск по названию": "Поиск по названию",
+    "Сначала дешевле": "Сначала дешевле",
+    "Сначала дороже": "Сначала дороже",
+    "По названию": "По названию",
+    "Все типы": "Все типы",
+    "⌕  Поиск по названию": "⌕  Поиск по названию",
+    "←  Назад": "←  Назад",
+    "Оставить заявку": "Оставить заявку",
+    "Наш менеджер свяжется с вами и поможет с оформлением и подбором заказа в самое ближайшее время.": "Наш менеджер свяжется с вами и поможет с оформлением и подбором заказа в самое ближайшее время.",
+    "Состав:": "Состав:",
+    "Канапе с ветчиной и мягким сыром": "Канапе с ветчиной и мягким сыром",
+    "Тартин с фуа-гра и вишнёвым компоте": "Тартин с фуа-гра и вишнёвым компоте",
+    "Боссче с лососем": "Боссче с лососем",
+    "Боссче с цыплёнком карри": "Боссче с цыплёнком карри",
+    "Канапе с вяленым черри и салями": "Канапе с вяленым черри и салями",
+    "Подробный состав и характеристики уточняйте у менеджера.": "Подробный состав и характеристики уточняйте у менеджера.",
+    "ФУДБОКСЫ • КОРПОРАТИВЫ • ФУРШЕТЫ": "ФУДБОКСЫ • КОРПОРАТИВЫ • ФУРШЕТЫ",
+    "ВКУСНЫЙ СЛЕД": "ВКУСНЫЙ СЛЕД",
+    "Готовые фудбоксы и закуски для ваших событий": "Готовые фудбоксы и закуски для ваших событий",
+    "Собрать фудбокс": "Собрать фудбокс",
+    "Смотреть готовые": "Смотреть готовые",
+    "Свежие продукты, меню под вас": "Свежие продукты, меню под вас",
+    "Всё для вкусного события": "Всё для вкусного события",
+    "Свежие продукты": "Свежие продукты",
+    "Отбираем качественные ингредиенты": "Отбираем качественные ингредиенты",
+    "Меню под вас": "Меню под вас",
+    "Подберём набор под ваш повод": "Подберём набор под ваш повод",
+    "Срочные заказы": "Срочные заказы",
+    "Поможем организовать быстро": "Поможем организовать быстро",
+    "Фикс-стоимость": "Фикс-стоимость",
+    "Понятная цена до оформления": "Понятная цена до оформления",
+    "Выберите категорию и соберите свой фудбокс": "Выберите категорию и соберите свой фудбокс",
+    "Все позиции": "Все позиции",
+    "Галерея": "Галерея",
+    "Идеи для вашего события": "Идеи для вашего события",
+    "Помогаем организовать фуршеты и корпоративные мероприятия.": "Помогаем организовать фуршеты и корпоративные мероприятия.",
+    "Отзывы": "Отзывы",
+    "Всё очень вкусно, красиво оформлено и доставлено вовремя!": "Всё очень вкусно, красиво оформлено и доставлено вовремя!",
+    "Отличный выбор закусок для мероприятия.": "Отличный выбор закусок для мероприятия.",
+    "Спасибо за оперативную работу и качество!": "Спасибо за оперативную работу и качество!",
+    "Часто задаваемые вопросы": "Часто задаваемые вопросы",
+    "Минимальной суммы нет. Большинство позиций – от 5 порций, а часть закусок можно заказать от 1 порции: минимум показан в карточке. Точное количество в порции указано в карточке товара.": "Минимальной суммы нет. Большинство позиций – от 5 порций, а часть закусок можно заказать от 1 порции: минимум показан в карточке. Точное количество в порции указано в карточке товара.",
+    "Сколько стоит доставка и где самовывоз?": "Сколько стоит доставка и где самовывоз?",
+    "Самовывоз: ул. Притыцкого 26. Стоимость доставки уточните у менеджера.": "Самовывоз: ул. Притыцкого 26. Стоимость доставки уточните у менеджера.",
+    "Как мне узнать состав блюд и КБЖУ?": "Как мне узнать состав блюд и КБЖУ?",
+    "Состав и характеристики указаны в карточке товара.": "Состав и характеристики указаны в карточке товара.",
+    "Какие есть способы оплаты?": "Какие есть способы оплаты?",
+    "Доступные способы оплаты уточните у менеджера.": "Доступные способы оплаты уточните у менеджера.",
+    "В каком виде приезжает заказ?": "В каком виде приезжает заказ?",
+    "Фудбоксы упакованы в картонные боксы.": "Фудбоксы упакованы в картонные боксы.",
+    "Готовые фудбоксы": "Готовые фудбоксы",
+    "Ничего не нужно придумывать: в боксе уже всё есть.": "Ничего не нужно придумывать: в боксе уже всё есть.",
+    "Не нашли подходящий фудбокс? Соберите самостоятельно!": "Не нашли подходящий фудбокс? Соберите самостоятельно!",
+    "По этим параметрам ничего не найдено": "По этим параметрам ничего не найдено",
+    "↑  Начало меню": "↑  Начало меню",
+    "↓  Конец меню": "↓  Конец меню",
+    "Смотреть все позиции": "Смотреть все позиции",
+    "Максимум 999 единиц позиции": "Максимум 999 единиц позиции",
+    "Увеличить": "Увеличить",
+    "Уменьшить": "Уменьшить",
+    "Открыть Бокс Праздничный": "Открыть Бокс Праздничный",
+    "Корзина": "Корзина",
+    "Принимаем заказы до 23:00 (Минск)": "Принимаем заказы до 23:00 (Минск)",
+    "Сейчас заказы не принимаются. Работаем ежедневно 09:00–23:00 по Минску.": "Сейчас заказы не принимаются. Работаем ежедневно 09:00–23:00 по Минску.",
+    "Итого": "Итого",
+    "Оформить заказ": "Оформить заказ",
+    "Заказы принимаются с 09:00 до 23:00": "Заказы принимаются с 09:00 до 23:00",
+    "Демо: часть категорий назначена временно, состав не подтверждён": "Демо: часть категорий назначена временно, состав не подтверждён",
+    "⌕   Поиск по названию": "⌕   Поиск по названию",
+    "Ваше имя *": "Ваше имя *",
+    "Ваше имя": "Ваше имя",
+    "Отправить заказ": "Отправить заказ",
+    "Отправить": "Отправить",
+    "Укажите корректный номер телефона (9–15 цифр)": "Укажите корректный номер телефона (9–15 цифр)",
+    "Введите имя (минимум 2 символа)": "Введите имя (минимум 2 символа)",
+    "Заказы принимаются с 09:00 до 23:00 по Минску.": "Заказы принимаются с 09:00 до 23:00 по Минску.",
+    "Отправляем…": "Отправляем…",
+    "Для отправки запустите сайт через npm start.": "Для отправки запустите сайт через npm start.",
+    "Имя: ": "Имя: ",
+    "Телефон: ": "Телефон: ",
+    "не указан": "не указан",
+    "Комментарий: ": "Комментарий: ",
+    "нет": "нет",
+    "Заказ:": "Заказ:",
+    "Итого: ": "Итого: ",
+    "Заказ с сайта «Вкусный След»": "Заказ с сайта «Вкусный След»",
+    "Заявка с сайта «Вкусный След»": "Заявка с сайта «Вкусный След»",
+    "Открылось письмо для отправки. Проверьте данные и нажмите «Отправить» в почтовом приложении.": "Открылось письмо для отправки. Проверьте данные и нажмите «Отправить» в почтовом приложении.",
+    "Не удалось отправить": "Не удалось отправить",
+    "Заказ сохранён!": "Заказ сохранён!",
+    "Заявка сохранена!": "Заявка сохранена!",
+    "Ошибка отправки. Попробуйте снова.": "Ошибка отправки. Попробуйте снова.",
+    "Следующие: ": "Следующие: ",
+    "Предыдущие: ": "Предыдущие: ",
+    "Какая сумма минимального заказа?": "Какая сумма минимального заказа?",
+    "Состав и характеристики указаны в карточке товара. За уточнениями обращайтесь к менеджеру.": "Состав и характеристики указаны в карточке товара. За уточнениями обращайтесь к менеджеру.",
+    "Фудбоксы упакованы в картонные боксы. В макете также указана герметичная эко-упаковка.": "Фудбоксы упакованы в картонные боксы. В макете также указана герметичная эко-упаковка.",
+    "Боссче": "Боссче",
+    "Позиции пока отсутствуют": "Позиции пока отсутствуют",
+    "Следующая фотография": "Следующая фотография",
+    "Предыдущая фотография": "Предыдущая фотография",
+    "Собрать свой бокс": "Собрать свой бокс",
+    "Связаться с нами": "Связаться с нами",
+    "Рекомендации": "Рекомендации",
+    "Вид фото ": "Вид фото ",
+    "Следующий вид фото": "Следующий вид фото",
+    "На главную": "На главную",
+    "Меню": "Меню",
+    "Позвонить нам": "Позвонить нам",
+    "Парнерам": "Парнерам",
+    "Вопрос-ответ": "Вопрос-ответ",
+    "Багет,": "Багет,",
+    "Багет, томаты, свинина, укроп, соус-барбекю, крем-соус, лук-порей, шпинат, соль, перец, чеснок": "Багет, томаты, свинина, укроп, соус-барбекю, крем-соус, лук-порей, шпинат, соль, перец, чеснок",
+    "КБЖУ: 12/14/16 на 100г": "КБЖУ: 12/14/16 на 100г",
+    "Уменьшить количество": "Уменьшить количество",
+    "Увеличить количество": "Увеличить количество",
+    "Добавить в корзину": "Добавить в корзину"
+  }
+}

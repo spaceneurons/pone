@@ -48,8 +48,8 @@ const card=(p,mode='food')=>{
   if(p.tag)photo.append(el('span','m-tag',p.tag));
   const details=foodDetails.get(p.id)||{};
   const title=el('h3','m-card-name',p.name);
-  const description=el('p','m-food-description',details.description||'Состав уточняйте у менеджера');
-  const meta=el('div','m-food-meta');meta.append(el('strong','',money(p.price)),el('span','',details.weight||''));
+  const description=el('p','m-food-description',p.description||details.description||'Состав уточняйте у менеджера');
+  const meta=el('div','m-food-meta');meta.append(el('strong','',money(p.price)),el('span','',p.weight||details.weight||''));
   const controls=el('div','m-card-controls'),q=el('output','m-qty',String(constructorQuantities.get(p.id)||p.min||1));
   q.setAttribute('aria-live','polite');
   const step=d=>{const n=Math.min(999,Math.max(p.min||1,Number(q.textContent)+d));q.textContent=String(n);constructorQuantities.set(p.id,n)};

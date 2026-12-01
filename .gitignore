@@ -8,3 +8,7 @@ dist/
 !.env.example
 
 data/
+
+/office/private/config.php
+/office/public/media/*
+!/office/public/media/.htaccess
